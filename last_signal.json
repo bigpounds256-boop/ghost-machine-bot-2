@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28 19:59 UTC",
+  "generated_at": "2026-11-29 01:04 UTC",
   "doctrine": "Preemptive Predictive Wick-Rejection / Defensive Staff",
   "results": {
     "BTC/USD": {
@@ -11,13 +11,23 @@
     "EUR/USD": {
       "asset_class": "forex",
       "signal": {
-        "error": "503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash:generateContent"
+        "error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)"
       }
     },
     "XAU/USD": {
       "asset_class": "metals",
       "signal": {
-        "error": "503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash:generateContent"
+        "trade_signal_doctrine": {
+          "status": "NO TRADE",
+          "reason": "Market is compressed in an extremely tight sideways range between 3654.45 and 3654.68 (M15 ATR 0.21518, M15 RSI 53.2) across H1, M15, and M5 timeframes. There is no active lower-timeframe Break of Structure (BOS), unmitigated Fair Value Gap (FVG), or clear predictive defensive staff zone. Lower-timeframe neutral alignment conflicts with H4 bullish structure, resulting in insufficient confluence for a high-probability preemptive entry.",
+          "confidence_model": {
+            "total_doctrine_checks": 17,
+            "buy_conditions_met": 6,
+            "sell_conditions_met": 5,
+            "confidence_percentage": "35.29%",
+            "dominant_bias_reason": "Buy scenario holds a minor structural edge due to H4 HTF bullish trend and price maintaining above the 3650 Quarter Theory level; however, lack of lower-timeframe directional momentum, volume expansion, and defined wick-rejection defensive staff keeps confidence far below the mandatory 80% threshold."
+          }
+        }
       }
     }
   }
