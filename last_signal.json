@@ -1,72 +1,23 @@
 {
-  "generated_at": "2026-11-29 23:10 UTC",
+  "generated_at": "2026-11-30 04:15 UTC",
   "doctrine": "Preemptive Predictive Wick-Rejection / Defensive Staff",
   "results": {
     "BTC/USD": {
       "asset_class": "crypto",
       "signal": {
-        "error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)"
+        "error": "503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash:generateContent"
       }
     },
     "EUR/USD": {
       "asset_class": "forex",
       "signal": {
-        "trade_signal_doctrine": {
-          "status": "NO TRADE",
-          "reason": "All monitored timeframes (H4, H1, M15, M5) display neutral/sideways trend structure. Volatility is severely compressed (M15 ATR 0.00068) and momentum indicators sit near equilibrium (M15 RSI 51.8). Price action is tightly range-bound between 1.09300 and 1.09450 without multi-timeframe structural alignment or a definitive predictive defensive staff zone.",
-          "confidence_model": {
-            "total_doctrine_checks": 17,
-            "buy_conditions_met": 7,
-            "sell_conditions_met": 8,
-            "confidence_percentage": "47.06%",
-            "dominant_bias_reason": "Market is in range consolidation without clear HTF orderflow direction or institutional wick-rejection setup; neither scenario meets the minimum 80% threshold (14/17 checks)."
-          }
-        }
+        "error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)"
       }
     },
     "XAU/USD": {
       "asset_class": "metals",
       "signal": {
-        "trade_signal_doctrine": {
-          "asset": "XAU/USD",
-          "bias": "BUY",
-          "trade_type": "BUY-LIMIT",
-          "entry_zone": "3654.50 - 3657.00",
-          "entry_price": "3656.00",
-          "invalidation_stop": "3652.50",
-          "take_profit": {
-            "primary_tp": "3684.00",
-            "extreme_tp": "3697.50",
-            "risk_reward_ratio": "1:11.8"
-          },
-          "timeframes_used": [
-            "H4",
-            "H1",
-            "M15",
-            "M5"
-          ],
-          "entry_logic": "Preemptive entry at predicted wick-rejection zone (defensive staff) with tight SL; no waiting for confirmation.",
-          "confluences": [
-            "Confluence 1: SMC/ICT Order Block & BOS + MSNR Support + EMA50/200 Trend Alignment \u2014 Price executed a bullish Break of Structure (BOS) on M15/M5 above 3661.59, creating an unmitigated bullish Order Block at 3654.50\u20133657.00. This aligns with Malaysian SNR horizontal support at 3654.30 and H4 bullish trend structure, providing structural defense for a preemptive wick rejection.",
-            "Confluence 2: Candle Range Theory (CRT) Breakout + FVG Mitigation + M15 RSI Momentum Impulse \u2014 CRT reveals explosive expansion out of the 3654.30\u20133659.60 consolidation range. An unmitigated Fair Value Gap (FVG) exists between 3655.10 and 3661.37. M15 RSI at 93.2 confirms intense buying momentum, predicting a swift retest and rejection off the defensive staff limit resting price.",
-            "Confluence 3: Demand Zone + Candlestick Pattern Expansion + ATR Volatility Expansion \u2014 A fresh M15 Demand Zone formed at 3654.40\u20133656.50 following a strong bullish engulfing impulse. M15 ATR (1.78625) expansion signals dynamic range expansion, validating that a pullback to 3656.00 will absorb residual supply and fuel instant upward continuation.",
-            "Confluence 4: Fibonacci 0.618 Golden Ratio + Standard Deviation Band + Quarter Theory \u2014 The 61.8% Fibonacci retracement of the M15 impulse (3647.14 to 3666.52) rests at 3654.54, overlapping the -1.5 SD band of the recent wave. This structural convergence sits directly above the 3650.00 Quarter Theory institutional level, validating 3656.00 as the optimal entry price.",
-            "Confluence 5: Trendline Breakout + Chart Pattern (Ascending Triangle) + Volume Accumulation \u2014 Price broke out of an M15 ascending consolidation triangle with strong buyers' accumulation. Retesting the broken upper boundary at 3656.00 acts as defensive staff support, aligning with multi-timeframe trend continuation towards HTF liquidity targets at 3684.00+."
-          ],
-          "confidence_model": {
-            "total_doctrine_checks": 17,
-            "buy_conditions_met": 15,
-            "sell_conditions_met": 2,
-            "confidence_percentage": "88.24%",
-            "dominant_bias_reason": "H4 trend is strongly bullish, supported by M15/M5 structural breakout, high momentum RSI (93.2), and unmitigated FVG/Demand zone defensive staff confluence at 3654.50-3657.00."
-          },
-          "risk_profile": {
-            "expected_rr": "1:11.8",
-            "stop_type": "HTF structure invalidation (preemptive)",
-            "note": "Preemptive entry captures full HTF continuation without waiting for wick confirmation."
-          },
-          "status": "PENDING - valid only if price taps predictive zone"
-        }
+        "error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)"
       }
     }
   }
