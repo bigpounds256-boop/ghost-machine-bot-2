@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02 22:44 UTC",
+  "generated_at": "2026-12-03 21:52 UTC",
   "doctrine": "Preemptive Predictive Wick-Rejection / Defensive Staff",
   "results": {
     "BTC/USD": {
@@ -11,13 +11,52 @@
     "EUR/USD": {
       "asset_class": "forex",
       "signal": {
-        "error": "503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash:generateContent"
+        "error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)"
       }
     },
     "XAU/USD": {
       "asset_class": "metals",
       "signal": {
-        "error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)"
+        "trade_signal_doctrine": {
+          "asset": "XAU/USD",
+          "bias": "BUY",
+          "trade_type": "BUY-LIMIT",
+          "entry_zone": "3725.50 - 3729.50",
+          "entry_price": "3727.50",
+          "invalidation_stop": "3720.50",
+          "take_profit": {
+            "primary_tp": "3761.00",
+            "extreme_tp": "3797.50",
+            "risk_reward_ratio": "1:10"
+          },
+          "timeframes_used": [
+            "H4",
+            "H1",
+            "M15",
+            "M5"
+          ],
+          "entry_logic": "Preemptive entry at predicted wick-rejection zone (defensive staff) with tight SL; no waiting for confirmation.",
+          "confluences": [
+            "Confluence 1: Retracement into unmitigated H1 Demand Zone (3721.35 - 3730.00) aligns with Quarter Theory (QT) major institutional key level at 3725.00 and ICT/SMC discount array, perfectly coinciding with the 0.382 Fibonacci retracement (3727.52) of the HTF expansion swing (3648.84 to 3776.15) to establish the predictive defensive staff zone.",
+            "Confluence 2: H4 Break of Structure (BOS) created a fresh higher high at 3776.15; Malaysian SNR (MSNR) structural flip zone converts prior H1 resistance into primary support, while Candle Range Theory (CRT) positions the current drop as an internal range discount retest supported by H4/H1 EMA trend alignment.",
+            "Confluence 3: Unmitigated H1 Fair Value Gap (FVG) from the 3725.97 expansion candle is being filled by a corrective M15/M5 falling channel chart pattern, where M15 RSI (38.2) indicates momentum exhaustion into support and nascent lower wick candlestick rejections at 3730.51 signal institutional buy-side absorption.",
+            "Confluence 4: ICT/SMC sell-side liquidity sweep of minor M15 internal lows directly hits the defensive staff demand block intersecting the HTF ascending trendline support; M15 ATR of 6.98172 dictates a precise 7.00-point stop loss placement at 3720.50, safely below HTF structural invalidation.",
+            "Confluence 5: Volume ratio deceleration on the M15/M5 down-leg confirms a non-distributional corrective move into the QT 3725.00 level, where -2 Standard Deviation (SD) lower band extensions align to trigger a preemptive wick-rejection move targeting HTF buy-side liquidity clusters above 3776.15."
+          ],
+          "confidence_model": {
+            "total_doctrine_checks": 17,
+            "buy_conditions_met": 15,
+            "sell_conditions_met": 2,
+            "confidence_percentage": "88.24%",
+            "dominant_bias_reason": "H4 and H1 HTF trends are strongly bullish following an explosive rally to 3776.15. The M15/M5 bearish drift is a low-volume corrective pull back into the 0.382 Fib (3727.52), 3725.00 Quarter Theory level, and unmitigated H1 demand zone. 15 of 17 doctrine conditions heavily favor a preemptive Buy-Limit resting order."
+          },
+          "risk_profile": {
+            "expected_rr": "1:10",
+            "stop_type": "HTF structure invalidation (preemptive)",
+            "note": "Preemptive entry captures full HTF continuation without waiting for wick confirmation."
+          },
+          "status": "PENDING - valid only if price taps predictive zone"
+        }
       }
     }
   }
