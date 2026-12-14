@@ -1,82 +1,23 @@
 {
-  "generated_at": "2026-12-13 23:25 UTC",
+  "generated_at": "2026-12-14 10:56 UTC",
   "doctrine": "Preemptive Predictive Wick-Rejection / Defensive Staff",
   "results": {
     "BTC/USD": {
       "asset_class": "crypto",
       "signal": {
-        "trade_signal_doctrine": {
-          "asset": "BTC/USD",
-          "bias": "BUY",
-          "trade_type": "BUY-LIMIT",
-          "entry_zone": "47610.00 - 47660.00",
-          "entry_price": "47635.00",
-          "invalidation_stop": "47520.00",
-          "take_profit": {
-            "primary_tp": "48150.00",
-            "extreme_tp": "48785.00",
-            "risk_reward_ratio": "1:10.00"
-          },
-          "timeframes_used": [
-            "H4",
-            "H1",
-            "M15",
-            "M5"
-          ],
-          "entry_logic": "Preemptive entry at predicted wick-rejection zone (defensive staff) with tight SL; no waiting for confirmation.",
-          "confluences": [
-            "Confluence 1: ICT/SMC Order Block mitigation meets H4 Demand Zone (47580-47650) and Major Quarter 47500 level support, causally aligned with M15 ATR (130.41) volatility expansion limits where institutional limit buys absorb sell-side liquidity for a preemptive wick bounce.",
-            "Confluence 2: MSNR horizontal wick overlap (47606-47620) combined with Candlestick lower wick rejection patterns on M15/M5 and CRT range low sweep, causally backed by oversold M15 RSI (32.2) triggering an immediate mean-reversion move.",
-            "Confluence 3: 0.618 Fibonacci golden pocket (47630 from 46941 low to 48745 high) aligning with the H4 ascending trendline support and Standard Deviation -2 extension, where price touching the lower M15 Bollinger Band causally forces statistical rebound.",
-            "Confluence 4: Structural H4 Break of Structure (BOS) maintaining macro trend integrity above HTF EMA 50/200, framing the H1/M15 pullbacks inside a Bullish Flag pattern targeting an unmitigated upper M15/H1 FVG (47900-48030).",
-            "Confluence 5: VPVR High Volume Node (POC support cluster at 47600-47650) and Fibonacci Circle defensive arc support, where declining lower-timeframe sell volume causally fuels momentum toward tapping buy-side liquidity resting above 48164 and 48745."
-          ],
-          "confidence_model": {
-            "total_doctrine_checks": 17,
-            "buy_conditions_met": 15,
-            "sell_conditions_met": 4,
-            "confidence_percentage": "88.2%",
-            "dominant_bias_reason": "H4 macro structure remains firmly bullish. Price is retesting the 0.618 Fib golden pocket, H4 demand zone, MSNR horizontal wick overlaps, and -2 SD extension at 47610-47660, while M15 RSI is oversold (32.2) and ATR indicates downside volatility exhaustion, signaling high probability for a preemptive defensive wick rejection."
-          },
-          "risk_profile": {
-            "expected_rr": "1:10.00",
-            "stop_type": "HTF structure invalidation (preemptive)",
-            "note": "Preemptive entry captures full HTF continuation without waiting for wick confirmation."
-          },
-          "status": "PENDING - valid only if price taps predictive zone"
-        }
+        "error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)"
       }
     },
     "EUR/USD": {
       "asset_class": "forex",
       "signal": {
-        "trade_signal_doctrine": {
-          "status": "NO TRADE",
-          "reason": "Market is in an extremely compressed sideways range across all timeframes (H4, H1, M15, M5 neutral) with an M15 ATR of 0.00071. Neither the Buy scenario (6/17 checks) nor the Sell scenario (7/17 checks) reaches the mandatory 80% confidence threshold (maximum confidence achieved is 41.2%). The lack of clear HTF Break of Structure (BOS), absence of MTF trend alignment, and low-volatility consolidation prevent the establishment of a high-probability predictive defensive staff zone.",
-          "confidence_model": {
-            "total_doctrine_checks": 17,
-            "buy_conditions_met": 6,
-            "sell_conditions_met": 7,
-            "confidence_percentage": "41.2%",
-            "dominant_bias_reason": "A slight sell bias exists due to the broader H4 markdown from 1.0890 to 1.0780 and repeated rejections near the top of the tight consolidation range at 1.07935. However, neutral M15 RSI (55.9), flat momentum indicators, and lack of MTF directional structure keep confidence well below the required 80% threshold, strictly dictating No Trade under the doctrine."
-          }
-        }
+        "error": "503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash:generateContent"
       }
     },
     "XAU/USD": {
       "asset_class": "metals",
       "signal": {
-        "trade_signal_doctrine": {
-          "status": "NO TRADE",
-          "reason": "Conflict between higher timeframe bullish trend (H4) and severely overbought lower timeframe momentum (M15 RSI 83.7) combined with sideways/neutral structure on H1, M15, and M5. Price is compressing against M15 range highs (3732.73) without a confirmed HTF discount mitigation or valid preemptive defensive staff zone alignment across all 17 doctrine checks.",
-          "confidence_model": {
-            "total_doctrine_checks": 17,
-            "buy_conditions_met": 5,
-            "sell_conditions_met": 7,
-            "confidence_percentage": "41.18%",
-            "dominant_bias_reason": "Sell scenario scored highest at 41.18% (7/17 checks met due to overbought RSI, upper wick rejections near 3732.73, and Quarter Theory resistance), while Buy scenario scored 29.41% (5/17 checks met). Neither scenario approaches the mandatory 80% confidence threshold (>=14 checks) required for a doctrine-compliant preemptive entry order."
-          }
-        }
+        "error": "503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash:generateContent"
       }
     }
   }
