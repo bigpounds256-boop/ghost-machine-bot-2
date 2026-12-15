@@ -1,17 +1,27 @@
 {
-  "generated_at": "2026-12-14 10:56 UTC",
+  "generated_at": "2026-12-15 08:11 UTC",
   "doctrine": "Preemptive Predictive Wick-Rejection / Defensive Staff",
   "results": {
     "BTC/USD": {
       "asset_class": "crypto",
       "signal": {
-        "error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)"
+        "error": "503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash:generateContent"
       }
     },
     "EUR/USD": {
       "asset_class": "forex",
       "signal": {
-        "error": "503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash:generateContent"
+        "trade_signal_doctrine": {
+          "status": "NO TRADE",
+          "reason": "Severe multi-timeframe misalignment exists between the strongly bearish H4 trend and the sideways/neutral H1, M15, and M5 structures. Current price (1.0740) is isolated inside a mid-range low-volatility squeeze (M15 ATR 0.00053, M15 RSI 54.6) without tapping key HTF supply/FVG overhead at 1.0750-1.0760. No valid predictive defensive staff zone meets the mandatory 80% confluence threshold.",
+          "confidence_model": {
+            "total_doctrine_checks": 17,
+            "buy_conditions_met": 7,
+            "sell_conditions_met": 6,
+            "confidence_percentage": "41.18%",
+            "dominant_bias_reason": "Buy scenario reaches 41.18% (7/17 checks) driven by M15 lower-wick liquidity sweeps near 1.07235 and neutral RSI (54.6), while Sell scenario reaches 35.29% (6/17 checks) based on H4 bearish structure and BOS. Both scenarios fail the doctrine's mandatory 80% execution threshold."
+          }
+        }
       }
     },
     "XAU/USD": {
