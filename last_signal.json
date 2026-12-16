@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16 14:56 UTC",
+  "generated_at": "2026-12-16 22:31 UTC",
   "doctrine": "Preemptive Predictive Wick-Rejection / Defensive Staff",
   "results": {
     "BTC/USD": {
@@ -11,17 +11,23 @@
     "EUR/USD": {
       "asset_class": "forex",
       "signal": {
+        "error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)"
+      }
+    },
+    "XAU/USD": {
+      "asset_class": "metals",
+      "signal": {
         "trade_signal_doctrine": {
-          "asset": "EUR/USD",
+          "asset": "XAU/USD",
           "bias": "SELL",
           "trade_type": "SELL-LIMIT",
-          "entry_zone": "1.07220 - 1.07270",
-          "entry_price": "1.07245",
-          "invalidation_stop": "1.07345",
+          "entry_zone": "3655.50 - 3659.50",
+          "entry_price": "3657.80",
+          "invalidation_stop": "3663.50",
           "take_profit": {
-            "primary_tp": "1.06930",
-            "extreme_tp": "1.06245",
-            "risk_reward_ratio": "1:10"
+            "primary_tp": "3615.00",
+            "extreme_tp": "3590.00",
+            "risk_reward_ratio": "1:11.9"
           },
           "timeframes_used": [
             "H4",
@@ -31,32 +37,26 @@
           ],
           "entry_logic": "Preemptive entry at predicted wick-rejection zone (defensive staff) with tight SL; no waiting for confirmation.",
           "confluences": [
-            "Confluence 1: Premium ICT/SMC Bearish Order Block sitting within an unmitigated H1 FVG (1.07186-1.07364) combined with H1/H4 H4 Demand-to-Supply flip zone, validated by H4/H1 EMA 50/200 downward slope alignment.",
-            "Confluence 2: MSNR structural support-turned-resistance pivot at 1.0725 confluent with Quarter Theory (1.07250 major level) and descending channel upper trendline bounce, verified by MACD histogram maintaining bearish expansion below zero.",
-            "Confluence 3: Fibonacci 0.382 retracement (1.07262) of the recent H4 swing leg (1.07793 to 1.06934) aligning with CRT candle expansion upper wick boundary and candlestick upper rejection wicks, confirmed by M15 RSI (50.9) resetting back to mid-line neutral prior to downward impulse resumption.",
-            "Confluence 4: HTF Break of Structure (BOS) pushing past 1.0730/1.0700 support accompanied by an M15 bearish flag consolidation pattern and Standard Deviation lower band expansion, aligned with tight M15 ATR (0.00076) volatility compression signaling imminent downward expansion.",
-            "Confluence 5: Multi-Timeframe Alignment across H4 and H1 bearish trends pointing toward HTF sell-side liquidity clusters below 1.06930 and 1.06500, reinforced by VPVR overhead high-volume node resistance at 1.0725 capping upward retracements."
+            "Confluence 1: HTF Bearish Structure & SMC Mitigation \u2014 H4 and H1 timeframes exhibit a macro bearish trend following a Break of Structure (BOS) down to 3613.89. The retracement to 3660.45 mitigated an unmitigated H1/M15 Supply Zone and Fair Value Gap (FVG). Trend Indicators (H4/H1 EMA 50/200 alignment and Ichimoku cloud posture) remain bearish, confirming the defensive staff at 3655.50 - 3659.50 as a strong mitigation entry point.",
+            "Confluence 2: Malaysian SNR & Quarter Theory Alignment \u2014 The 3657.50 - 3660.00 region converges with an MSNR resistance flip and the 3660.00 Quarter Theory level. Momentum Indicators (M15 RSI at 64.1 approaching overbought exhaustion within a HTF downtrend, supported by Stochastic turning downward on M5) indicate buying momentum failure at this psychological staff level.",
+            "Confluence 3: Candle Range Theory (CRT) & Volatility Rejection \u2014 The H4 candle printed a prominent upper wick rejection at 3660.45, while lower timeframe M15/M5 candles formed bearish engulfing rejection patterns pushing price back toward 3648.85. Volatility Indicators (rejection off the upper +2.0 SD Bollinger Band with M15 ATR at 6.55) confirm upside rejection and downward volatility expansion.",
+            "Confluence 4: Fibonacci Geometry & Standard Deviation \u2014 The 3657.80 entry level sits precisely between the 0.618 and 0.786 Fibonacci Retracement levels of the drop from 3677.40 to 3613.89, supported by Fibonacci Circle arc boundaries. Standard Deviation (SD) analysis shows price overextended beyond 2.0 SD from the mean, triggering mean-reversion back into HTF bearish flow.",
+            "Confluence 5: Trendline Break & Volume Distribution \u2014 Lower timeframes (M15/M5) executed a trendline break following the 3660.45 high. Volume Indicators (VROC and OBV displaying sell-side distribution volume on downward M5 bars) validate smart money unloading at the defensive staff zone to target sell-side liquidity below 3613.89 down to 3590.00."
           ],
           "confidence_model": {
             "total_doctrine_checks": 17,
             "buy_conditions_met": 3,
-            "sell_conditions_met": 15,
-            "confidence_percentage": "88.2%",
-            "dominant_bias_reason": "H4 and H1 market structure are strongly bearish with clear BOS below 1.0730, creating an unmitigated H1 FVG and supply zone at 1.0722-1.0727 confluent with 0.382 Fib retracement and the 1.0725 Quarter Theory level."
+            "sell_conditions_met": 14,
+            "confidence_percentage": "82.4%",
+            "dominant_bias_reason": "H4 and H1 trends are strictly bearish following a BOS to 3613.89. The pullback to 3660.45 created a predictive upper wick rejection at HTF supply/FVG. Combined with RSI overbought exhaustion at 64.1, MSNR resistance, and Fibonacci 0.618/0.786 alignment, the sell scenario achieves 14/17 checks (82.4% confidence)."
           },
           "risk_profile": {
-            "expected_rr": "1:10",
+            "expected_rr": "1:11.9",
             "stop_type": "HTF structure invalidation (preemptive)",
             "note": "Preemptive entry captures full HTF continuation without waiting for wick confirmation."
           },
           "status": "PENDING - valid only if price taps predictive zone"
         }
-      }
-    },
-    "XAU/USD": {
-      "asset_class": "metals",
-      "signal": {
-        "error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)"
       }
     }
   }
