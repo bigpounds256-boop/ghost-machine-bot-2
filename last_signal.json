@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17 02:43 UTC",
+  "generated_at": "2026-12-17 08:56 UTC",
   "doctrine": "Preemptive Predictive Wick-Rejection / Defensive Staff",
   "results": {
     "BTC/USD": {
@@ -11,52 +11,13 @@
     "EUR/USD": {
       "asset_class": "forex",
       "signal": {
-        "trade_signal_doctrine": {
-          "asset": "EUR/USD",
-          "bias": "SELL",
-          "trade_type": "SELL-LIMIT",
-          "entry_zone": "1.06850 - 1.06880",
-          "entry_price": "1.06860",
-          "invalidation_stop": "1.06935",
-          "take_profit": {
-            "primary_tp": "1.06630",
-            "extreme_tp": "1.06110",
-            "risk_reward_ratio": "1:10"
-          },
-          "timeframes_used": [
-            "H4",
-            "H1",
-            "M15",
-            "M5"
-          ],
-          "entry_logic": "Preemptive entry at predicted wick-rejection zone (defensive staff) with tight SL; no waiting for confirmation.",
-          "confluences": [
-            "Confluence 1: ICT/SMC premium array mitigation, H1 Supply Zone (1.06850-1.06918), and H4/H1 Break of Structure (BOS) down to 1.06622 interact with dynamic EMA 50/200 bearish trend alignment to establish institutional sell-side pressure.",
-            "Confluence 2: Unmitigated H1 Fair Value Gap (FVG) and 1.06875 Quarter Level align with predictive Candlestick Pattern wick-rejection dynamics, supported by M15 RSI(14) at 71.5 signaling overbought momentum exhaustion at resistance.",
-            "Confluence 3: Retest of Malaysian SNR (MSNR) broken support-turned-resistance and H1 descending trendline bounce form an M15 bearish flag chart pattern that caps against the upper M15 Bollinger Band given M15 ATR(14) of 0.0004.",
-            "Confluence 4: Internal M15 liquidity sweep via Candle Range Theory (CRT) expansion taps directly into the 0.5 - 0.618 Fibonacci retracement (1.06856 - 1.06911) of the recent H1 down-swing, validating defensive staff resistance.",
-            "Confluence 5: Defensive Staff supply zone at 1.06850-1.06880 holding structural integrity under Quarter Theory (1.06875) while VPVR volume profile shows diminishing buyer participation on the pullback, confirming weak demand into HTF bearish flow."
-          ],
-          "confidence_model": {
-            "total_doctrine_checks": 17,
-            "buy_conditions_met": 3,
-            "sell_conditions_met": 14,
-            "confidence_percentage": "82.35%",
-            "dominant_bias_reason": "H4 and H1 trends are firmly bearish following consecutive structural breaks down to 1.06622. M15 RSI at 71.5 indicates overbought pullback momentum into the 1.06850-1.06880 H1 FVG/Supply defensive staff and 50%-61.8% Fib retracement, offering high probability for a preemptive short limit order."
-          },
-          "risk_profile": {
-            "expected_rr": "1:10",
-            "stop_type": "HTF structure invalidation (preemptive)",
-            "note": "Preemptive entry captures full HTF continuation without waiting for wick confirmation."
-          },
-          "status": "PENDING - valid only if price taps predictive zone"
-        }
+        "error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)"
       }
     },
     "XAU/USD": {
       "asset_class": "metals",
       "signal": {
-        "error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)"
+        "error": "503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash:generateContent"
       }
     }
   }
