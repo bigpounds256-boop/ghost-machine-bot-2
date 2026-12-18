@@ -1,56 +1,17 @@
 {
-  "generated_at": "2026-12-18 02:36 UTC",
+  "generated_at": "2026-12-18 08:50 UTC",
   "doctrine": "Preemptive Predictive Wick-Rejection / Defensive Staff",
   "results": {
     "BTC/USD": {
       "asset_class": "crypto",
       "signal": {
-        "error": "503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash:generateContent"
+        "error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)"
       }
     },
     "EUR/USD": {
       "asset_class": "forex",
       "signal": {
-        "trade_signal_doctrine": {
-          "asset": "EUR/USD",
-          "bias": "SELL",
-          "trade_type": "SELL-LIMIT",
-          "entry_zone": "1.07360 - 1.07400",
-          "entry_price": "1.07380",
-          "invalidation_stop": "1.07470",
-          "take_profit": {
-            "primary_tp": "1.06980",
-            "extreme_tp": "1.06480",
-            "risk_reward_ratio": "1:10"
-          },
-          "timeframes_used": [
-            "H4",
-            "H1",
-            "M15",
-            "M5"
-          ],
-          "entry_logic": "Preemptive entry at predicted wick-rejection zone (defensive staff) with tight SL; no waiting for confirmation.",
-          "confluences": [
-            "Confluence 1: ICT/SMC Premium Bearish Order Block mitigation intersects Supply & Demand at 1.07350-1.07450 following an established H4 Break of Structure (BOS) to the downside. Trend Indicators (H4 bearish EMA50/200 alignment and Ichimoku cloud overlay) confirm that higher timeframe order flow remains heavily biased short despite the H1 corrective pullback.",
-            "Confluence 2: Malaysian SNR (MSNR) structural resistance level at 1.07380 aligns with Quarter Theory (QT) minor quarter 1.07375 and a Bearish Trendline Bounce originating from the 1.0790 HTF swing high. Volatility Indicators (M15 ATR of 0.0004 and upper Bollinger Band expansion boundary) indicate upside volatility exhaustion precisely at this structural node.",
-            "Confluence 3: Candle Range Theory (CRT) liquidity sweep above the M15 range high creates an M5/M15 Double Top Chart Pattern at 1.07388 with repetitive upper Candlestick Wicks signaling seller absorption. Momentum Indicators (M15 RSI at 59.3 rolling over alongside overbought Stochastic exhaustion on H1) validate waning buyer momentum at resistance.",
-            "Confluence 4: An unmitigated H4 Fair Value Gap (FVG) between 1.07360 and 1.07420 coincides with the exact 0.618 Fibonacci Retracement of the H4 impulse leg (1.07793 to 1.06622) at 1.07345 and Fibonacci Circles timing arcs. Volume Indicators (declining volume on the upward corrective push) confirm lack of institutional buying interest.",
-            "Confluence 5: Standard Deviation (+2SD predictive upper boundary) projects defensive staff resistance at 1.07380, directly opposing retail breakout attempts into liquidity clusters. Multi-timeframe alignment (H4 macro trend overruling H1 internal retracement) justifies a tight 9-pip invalidation stop above 1.07464 for a 1:10 R:R target toward 1.06480 liquidity."
-          ],
-          "confidence_model": {
-            "total_doctrine_checks": 17,
-            "buy_conditions_met": 5,
-            "sell_conditions_met": 15,
-            "confidence_percentage": "88.24%",
-            "dominant_bias_reason": "H4 macro bearish trend flow aligns with 0.618 Fib retracement, H4 bearish order block / FVG mitigation, M15/M5 double top upper wick rejections at 1.07388, fading volume/momentum indicators, and +2SD defensive staff projection."
-          },
-          "risk_profile": {
-            "expected_rr": "1:10",
-            "stop_type": "HTF structure invalidation (preemptive)",
-            "note": "Preemptive entry captures full HTF continuation without waiting for wick confirmation."
-          },
-          "status": "PENDING - valid only if price taps predictive zone"
-        }
+        "error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)"
       }
     },
     "XAU/USD": {
