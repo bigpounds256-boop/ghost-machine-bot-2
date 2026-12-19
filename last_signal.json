@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19 08:38 UTC",
+  "generated_at": "2026-12-19 14:42 UTC",
   "doctrine": "Preemptive Predictive Wick-Rejection / Defensive Staff",
   "results": {
     "BTC/USD": {
@@ -11,17 +11,7 @@
     "EUR/USD": {
       "asset_class": "forex",
       "signal": {
-        "trade_signal_doctrine": {
-          "status": "NO TRADE",
-          "reason": "Multi-timeframe conflict present: HTF H4 remains firmly bearish, while lower timeframes (H1, M15, M5) have collapsed into sideways/neutral consolidation with severe volatility compression (M15 ATR 0.00061, RSI 48.8). Neither Buy nor Sell scenario meets the mandatory 80% confidence threshold (14/17 doctrine concept alignments required).",
-          "confidence_model": {
-            "total_doctrine_checks": 17,
-            "buy_conditions_met": 4,
-            "sell_conditions_met": 6,
-            "confidence_percentage": "35.3%",
-            "dominant_bias_reason": "Sell scenario holds a marginal structural bias due to the H4 HTF downtrend and upper wick rejections around 1.0676; however, price is currently hovering at the bottom of a tight range at 1.06667 without a premium pullback to defensive supply, lacking momentum, volume, and MTF alignment required for execution."
-          }
-        }
+        "error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)"
       }
     },
     "XAU/USD": {
