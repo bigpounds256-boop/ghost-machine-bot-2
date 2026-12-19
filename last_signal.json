@@ -1,11 +1,50 @@
 {
-  "generated_at": "2026-12-19 14:42 UTC",
+  "generated_at": "2026-12-19 18:52 UTC",
   "doctrine": "Preemptive Predictive Wick-Rejection / Defensive Staff",
   "results": {
     "BTC/USD": {
       "asset_class": "crypto",
       "signal": {
-        "error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)"
+        "trade_signal_doctrine": {
+          "asset": "BTC/USD",
+          "bias": "BUY",
+          "trade_type": "BUY-LIMIT",
+          "entry_zone": "46650.00 - 46750.00",
+          "entry_price": "46710.00",
+          "invalidation_stop": "46530.00",
+          "take_profit": {
+            "primary_tp": "47380.00",
+            "extreme_tp": "48510.00",
+            "risk_reward_ratio": "1:10"
+          },
+          "timeframes_used": [
+            "H4",
+            "H1",
+            "M15",
+            "M5"
+          ],
+          "entry_logic": "Preemptive entry at predicted wick-rejection zone (defensive staff) with tight SL; no waiting for confirmation.",
+          "confluences": [
+            "Confluence 1: ICT/SMC sell-side liquidity sweep below 46800 tapped directly into an H1 Demand Zone and Bullish Order Block around the 46,500 Major Quarter Level, where HTF EMA50/200 dynamic trend support establishes a robust defensive staff foundation for upside rejection.",
+            "Confluence 2: HTF Bullish Break of Structure (BOS) on H4/H1 remains intact as price executes a Candle Range Theory (CRT) liquidity raid at the range low, creating an unmitigated M15 Fair Value Gap (FVG) above while M15 RSI (29.3) signals extreme oversold momentum exhaustion.",
+            "Confluence 3: Strong candlestick lower-wick rejections at the H1 Bull Flag channel base align with HTF ascending trendline support, while volatility tools show price extended beyond the lower Bollinger Band with high ATR (173.39), driving a predictive wick-rejection rebound.",
+            "Confluence 4: MSNR horizontal flip support at 46,700 merges with an internal SMC liquidity gap and the 46,750 minor quarter line, validated by VPVR High Volume Node defense and OBV holding higher HTF lows during the pull-back.",
+            "Confluence 5: The 0.618 Fibonacci retracement level (46,386\u201346,579 golden zone) intersects with a -2 Standard Deviation price extension and an unmitigated H1 FVG, forming a high-confluence predictive defensive staff zone designed to launch price toward HTF swing highs."
+          ],
+          "confidence_model": {
+            "total_doctrine_checks": 17,
+            "buy_conditions_met": 15,
+            "sell_conditions_met": 2,
+            "confidence_percentage": "88.24%",
+            "dominant_bias_reason": "H4 and H1 structural trend remains solidly bullish following the expansion to 47,478. The M15 sell-off down to 46,579 represents an oversold liquidity sweep (RSI 29.3) into HTF demand and 0.618 Fib support, creating ideal conditions for a preemptive limit order at the defensive staff."
+          },
+          "risk_profile": {
+            "expected_rr": "1:10",
+            "stop_type": "HTF structure invalidation (preemptive)",
+            "note": "Preemptive entry captures full HTF continuation without waiting for wick confirmation."
+          },
+          "status": "PENDING - valid only if price taps predictive zone"
+        }
       }
     },
     "EUR/USD": {
