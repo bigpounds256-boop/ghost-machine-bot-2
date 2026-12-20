@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19 21:50 UTC",
+  "generated_at": "2026-12-20 00:22 UTC",
   "doctrine": "Preemptive Predictive Wick-Rejection / Defensive Staff",
   "results": {
     "BTC/USD": {
@@ -11,13 +11,23 @@
     "EUR/USD": {
       "asset_class": "forex",
       "signal": {
-        "error": "503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash:generateContent"
+        "error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)"
       }
     },
     "XAU/USD": {
       "asset_class": "metals",
       "signal": {
-        "error": "503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash:generateContent"
+        "trade_signal_doctrine": {
+          "status": "NO TRADE",
+          "reason": "Market is in extreme micro-consolidation (range of ~0.22 USD across M5, M15, and H1 timeframes) with M15 RSI neutral at 52.0. MTF alignment fails (H4 bearish vs H1/M15/M5 neutral), and lower timeframe structural components (BOS, FVG, CRT, Volume) are completely flat, preventing either scenario from reaching the mandatory 80% confidence threshold.",
+          "confidence_model": {
+            "total_doctrine_checks": 17,
+            "buy_conditions_met": 5,
+            "sell_conditions_met": 6,
+            "confidence_percentage": "35.3%",
+            "dominant_bias_reason": "Sell scenario leads slightly due to the macro H4 bearish structure, but lack of MTF confluence, active volume, lower timeframe BOS/FVG, and volatility expansion keeps both Buy (29.4%) and Sell (35.3%) well below the required 80% execution threshold."
+          }
+        }
       }
     }
   }
