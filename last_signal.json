@@ -1,17 +1,27 @@
 {
-  "generated_at": "2026-12-20 00:22 UTC",
+  "generated_at": "2026-12-20 05:30 UTC",
   "doctrine": "Preemptive Predictive Wick-Rejection / Defensive Staff",
   "results": {
     "BTC/USD": {
       "asset_class": "crypto",
       "signal": {
-        "error": "503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash:generateContent"
+        "error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)"
       }
     },
     "EUR/USD": {
       "asset_class": "forex",
       "signal": {
-        "error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)"
+        "trade_signal_doctrine": {
+          "status": "NO TRADE",
+          "reason": "Multi-timeframe alignment fails as H4 exhibits a macro bearish trend while lower timeframes (H1, M15, M5) remain tightly compressed in a sideways/neutral consolidation between 1.0664 and 1.0676. Volatility is severely contracted (M15 ATR 0.0003), and M15 RSI at 62.8 indicates bullish intra-range momentum directly conflicting with the H4 trend structure. Without lower-timeframe Break of Structure (BOS) or MTF trend-momentum synchronization, high-probability defensive staff placement and 1:10+ R:R feasibility cannot be established, failing the mandatory 80% confidence threshold.",
+          "confidence_model": {
+            "total_doctrine_checks": 17,
+            "buy_conditions_met": 6,
+            "sell_conditions_met": 9,
+            "confidence_percentage": "52.94%",
+            "dominant_bias_reason": "Sell scenario achieves higher alignment due to H4 macro bearish trend, supply zone cap near 1.0676, and top-of-range wick rejections. However, conflicting M15 RSI (62.8), lack of M15/H1 bearish BOS, neutral MTF alignment, and heavy ATR contraction cap Sell confidence at 52.94%, well below the mandatory 80% execution threshold."
+          }
+        }
       }
     },
     "XAU/USD": {
@@ -19,13 +29,13 @@
       "signal": {
         "trade_signal_doctrine": {
           "status": "NO TRADE",
-          "reason": "Market is in extreme micro-consolidation (range of ~0.22 USD across M5, M15, and H1 timeframes) with M15 RSI neutral at 52.0. MTF alignment fails (H4 bearish vs H1/M15/M5 neutral), and lower timeframe structural components (BOS, FVG, CRT, Volume) are completely flat, preventing either scenario from reaching the mandatory 80% confidence threshold.",
+          "reason": "Market is locked in an extreme horizontal volatility compression (M15 ATR 0.217) between 3653.93 and 3654.15. While H4 trend is macro bearish, LTF structure (H1/M15/M5) is completely neutral with dead-center momentum (M15 RSI 48.7). No active LTF Break of Structure (BOS), unmitigated Fair Value Gap (FVG), or predictive wick-rejection defensive staff zone can be validated with the required >= 80% multi-concept confidence.",
           "confidence_model": {
             "total_doctrine_checks": 17,
-            "buy_conditions_met": 5,
-            "sell_conditions_met": 6,
-            "confidence_percentage": "35.3%",
-            "dominant_bias_reason": "Sell scenario leads slightly due to the macro H4 bearish structure, but lack of MTF confluence, active volume, lower timeframe BOS/FVG, and volatility expansion keeps both Buy (29.4%) and Sell (35.3%) well below the required 80% execution threshold."
+            "buy_conditions_met": 4,
+            "sell_conditions_met": 7,
+            "confidence_percentage": "41.2%",
+            "dominant_bias_reason": "Sell scenario holds slight structural alignment due to H4 macro bearish trend and overhead Quarter Theory resistance at 3655.00, but overall setup lacks lower-timeframe momentum, volume alignment, and actionable defensive staff placement, falling far short of the mandatory 80% threshold."
           }
         }
       }
