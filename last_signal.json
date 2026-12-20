@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20 16:04 UTC",
+  "generated_at": "2026-12-20 19:55 UTC",
   "doctrine": "Preemptive Predictive Wick-Rejection / Defensive Staff",
   "results": {
     "BTC/USD": {
@@ -9,13 +9,13 @@
           "asset": "BTC/USD",
           "bias": "BUY",
           "trade_type": "BUY-LIMIT",
-          "entry_zone": "46180.00 - 46320.00",
-          "entry_price": "46250.00",
-          "invalidation_stop": "45850.00",
+          "entry_zone": "46680.00 - 46760.00",
+          "entry_price": "46735.00",
+          "invalidation_stop": "46620.00",
           "take_profit": {
-            "primary_tp": "47080.00",
-            "extreme_tp": "50250.00",
-            "risk_reward_ratio": "1:10"
+            "primary_tp": "47440.00",
+            "extreme_tp": "47950.00",
+            "risk_reward_ratio": "1:10.5"
           },
           "timeframes_used": [
             "H4",
@@ -25,21 +25,21 @@
           ],
           "entry_logic": "Preemptive entry at predicted wick-rejection zone (defensive staff) with tight SL; no waiting for confirmation.",
           "confluences": [
-            "Confluence 1: ICT/SMC sell-side liquidity sweep of 46147 down to 45900 mitigates the H4 Demand Zone (45740-46150) and defends the 46000 Major Quarter line, intersecting precisely with the 0.618 golden ratio (46372) and 0.786 Fibonacci retracement (46080) calculated from the 45712 swing low to the 47442 HTF swing high.",
-            "Confluence 2: Multi-day H4 ascending trendline extending from 43713 and 45469 low acts as structural support at 45900, producing a prominent lower wick rejection candle on H4 and H1 while price pierces the lower 2-SD M15 Bollinger Band to trigger high-ATR (325.12) mean-reversion back toward the mean while flipping 46150 into an MSNR support level.",
-            "Confluence 3: Unmitigated H1 Fair Value Gap (FVG) between 46516 and 47083 creates a strong bullish liquidity draw above, supported by H4 Break of Structure (BOS) higher-high continuation to 47442 and HTF alignment with H4 EMA50/200 trend slope and positive MACD baseline momentum under Candle Range Theory (CRT) expansion.",
-            "Confluence 4: M15 chart pattern forms a double-bottom liquidity reclaim around 45900-46130 within deep SMC discount territory at the 46250 Minor Quarter line anchor, corroborated by M15 RSI (45.6) rebounding from oversold territory alongside Stochastic/CCI momentum troughing for a bullish reversal.",
-            "Confluence 5: Internal defensive staff zone at 46180-46320 exhibits consecutive M15/M5 higher-low wick rejections directly at the -2 Standard Deviation extension projection and Fibonacci circle arc node, confirming 46250 as the preemptive limit entry point prior to wick completion."
+            "Confluence 1: ICT/SMC sell-side liquidity sweep down to 45900 engineered liquidity, producing a strong bullish expansion that created a clear Break of Structure (BOS) above 46848. This establishes a defensive demand staff at 46680-46760, perfectly aligned with the H4/M15 bullish trend and EMA ribbon support.",
+            "Confluence 2: The rapid upward displacement created an unmitigated M15 Fair Value Gap (FVG) overlapping the key 46750 Quarter Level (QT) and Malaysian SNR (MSNR) resistance-turned-support flip, while M15 RSI (77.8) momentum confirms institutional buy-side pressure absorbing retests at the 46735 level.",
+            "Confluence 3: Candle Range Theory (CRT) expansion out of the 46130-46500 accumulation range is validated by strong H4 lower wick rejections and M15 ascending trendline dynamic support, while expanding M15 ATR (138.225) and widening upper Bollinger Bands project high-probability defensive staff wick rejection.",
+            "Confluence 4: The 0.382-0.5 Fibonacci retracement level of the 46130 to 46999 impulse aligns with a 1.5 Standard Deviation pullback boundary and the Volume Profile (VPVR) high volume node near 46735, ensuring strong order flow absorption and minimal drawdown.",
+            "Confluence 5: M5/M15 bull flag consolidation below the 47000 resistance level indicates mid-continuation structure, where multi-timeframe alignment across H4 and M15 plus strong ADX trend strength supports placing a preemptive limit order at 46735 to target HTF liquidity at 47440 and extreme expansion at 47950."
           ],
           "confidence_model": {
             "total_doctrine_checks": 17,
-            "buy_conditions_met": 16,
+            "buy_conditions_met": 15,
             "sell_conditions_met": 3,
-            "confidence_percentage": "94.1%",
-            "dominant_bias_reason": "H4 trend remains strongly bullish following a Break of Structure to 47442. The sharp selloff to 45900 executed a complete liquidity sweep of the previous H4 low and mitigated H4 demand at the 0.618-0.786 Fibonacci zone. Higher timeframe trendline support, H1 FVG liquidity draw above, and M15/M5 higher-low wick rejections confirm strong buy confluence."
+            "confidence_percentage": "88.24%",
+            "dominant_bias_reason": "Strong alignment across H4 and M15 bullish trends, robust SMC liquidity sweep at 45900, M15 FVG mitigation at 46750 quarter level, and strong RSI momentum expansion confirm high-probability defensive staff buy setup."
           },
           "risk_profile": {
-            "expected_rr": "1:10",
+            "expected_rr": "1:10.5",
             "stop_type": "HTF structure invalidation (preemptive)",
             "note": "Preemptive entry captures full HTF continuation without waiting for wick confirmation."
           },
@@ -50,13 +50,23 @@
     "EUR/USD": {
       "asset_class": "forex",
       "signal": {
-        "error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)"
+        "error": "503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash:generateContent"
       }
     },
     "XAU/USD": {
       "asset_class": "metals",
       "signal": {
-        "error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)"
+        "trade_signal_doctrine": {
+          "status": "NO TRADE",
+          "reason": "H4 trend is bearish, but lower timeframes (H1, M15, M5) are locked in an extreme horizontal consolidation around 3654.00 with M15 ATR compressed to 0.56973. Multi-timeframe alignment fails, price action lacks dynamic volatility, and no valid predictive defensive staff zone is currently actionable.",
+          "confidence_model": {
+            "total_doctrine_checks": 17,
+            "buy_conditions_met": 3,
+            "sell_conditions_met": 8,
+            "confidence_percentage": "47.06%",
+            "dominant_bias_reason": "The Sell scenario maintains a structural edge due to H4 bearish trend continuation, HTF BOS, and unmitigated supply above; however, lack of lower timeframe confirmation, flat volatility indicators, and unaligned MTF structure limit Sell alignment to 8 of 17 doctrine checks (47.06%), failing the mandatory 80% threshold required for order execution."
+          }
+        }
       }
     }
   }
