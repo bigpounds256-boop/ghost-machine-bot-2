@@ -1,27 +1,21 @@
 {
-  "generated_at": "2026-12-23 12:59 UTC",
+  "generated_at": "2026-12-23 19:28 UTC",
   "doctrine": "Preemptive Predictive Wick-Rejection / Defensive Staff",
   "results": {
     "BTC/USD": {
       "asset_class": "crypto",
       "signal": {
-        "error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)"
-      }
-    },
-    "EUR/USD": {
-      "asset_class": "forex",
-      "signal": {
         "trade_signal_doctrine": {
-          "asset": "EUR/USD",
-          "bias": "SELL",
-          "trade_type": "SELL-LIMIT",
-          "entry_zone": "1.06805 - 1.06825",
-          "entry_price": "1.06815",
-          "invalidation_stop": "1.06855",
+          "asset": "BTC/USD",
+          "bias": "BUY",
+          "trade_type": "BUY-LIMIT",
+          "entry_zone": "46850.00 - 46920.00",
+          "entry_price": "46890.00",
+          "invalidation_stop": "46710.00",
           "take_profit": {
-            "primary_tp": "1.06716",
-            "extreme_tp": "1.06415",
-            "risk_reward_ratio": "1:10"
+            "primary_tp": "48050.00",
+            "extreme_tp": "49500.00",
+            "risk_reward_ratio": "1:14.5"
           },
           "timeframes_used": [
             "H4",
@@ -31,25 +25,41 @@
           ],
           "entry_logic": "Preemptive entry at predicted wick-rejection zone (defensive staff) with tight SL; no waiting for confirmation.",
           "confluences": [
-            "Confluence 1: Premium array mitigation occurs at the M15 Supply Zone (1.06805-1.06825) overlapping an unmitigated M15 Fair Value Gap (1.06800-1.06836) within Smart Money Concepts (SMC); as price retraces upward into this supply, M15 RSI(14) remaining suppressed at 36.4 confirms weak bullish momentum, causing buyers to fail to fill the gap and triggering a predictive wick rejection.",
-            "Confluence 2: Following a bearish Break of Structure (BOS) below 1.06780, Candle Range Theory (CRT) indicates H1 range contraction around the 1.06800 Quarter Level; low volatility reflected by M15 ATR(14) of 0.00054 defines a tight defensive staff zone where order flow rejection is mathematically contained, preventing expansion past HTF invalidation.",
-            "Confluence 3: Malaysian Support/Resistance (MSNR) role-reversal resistance at 1.06815 aligns with the descending M15 trendline bounce point, where upper-wick Candlestick Patterns on M5 (23:10 H:1.06836, 23:50 H:1.06805) demonstrate active seller defense under short-term EMA/MACD downward trend pressure, directing price toward sell-side liquidity.",
-            "Confluence 4: A descending continuation Chart Pattern on M15 targets unmitigated sell-side liquidity clusters below 1.06716 and 1.06558 under ICT/SMC principles; selling off the upper pattern resistance boundary at 1.06815 coincides with intraday Stochastic/CCI momentum declining from lower-high retests, reinforcing downward continuation.",
-            "Confluence 5: The 61.8% Fibonacci Retracement of the latest M15 downleg aligns precisely with the Standard Deviation (SD) upper envelope of the defensive staff zone (1.06815-1.06825) and upper Bollinger Band / Keltner Channel resistance on M5; capping price expansion at this quantitative boundary forces a preemptive wick rejection before secondary textbook supply can be reached."
+            "Confluence 1: The sweep of sell-side liquidity at 46132.61 mitigated H4 demand, triggering an institutional reaction and M15 BOS above 46950 (ICT/SMC & Supply/Demand); placing a BUY-LIMIT at the newly formed M15 demand zone preemptively captures the defensive staff bounce in alignment with the H4 trend indicator.",
+            "Confluence 2: An unmitigated M15 Fair Value Gap (FVG) between 46752 and 46915 coincides with horizontal MSNR support at 46880 and lower timeframe candlestick wick rejections; M15 ATR of 177.17 bounds expected noise, allowing tight invalidation below 46710.",
+            "Confluence 3: Price broke out above an M15 descending trendline (Trendline Break) to form a V-bottom chart pattern over the 46750 minor Quarter Theory level; M15 RSI at 68.0 confirms expanding bullish momentum into the retest zone.",
+            "Confluence 4: The 16:00 H4 candle closed near its high (Candle Range Theory), while the pullback to 46890 aligns with the 0.618 Fibonacci retracement and 1 SD expansion boundary, supported by rising buy-side volume.",
+            "Confluence 5: Retesting the 46890 discount array intersects with Fibonacci circle time-price arcs near the 47000 institutional Quarter Theory anchor, backed by multi-timeframe momentum alignment across H4 and M15."
           ],
           "confidence_model": {
             "total_doctrine_checks": 17,
-            "buy_conditions_met": 7,
-            "sell_conditions_met": 15,
-            "confidence_percentage": "88.24%",
-            "dominant_bias_reason": "Intraday lower-high structure across H4, H1, M15, and M5 combined with M15 RSI at 36.4 and unmitigated M15 FVG / Supply zone at 1.06805-1.06825 provides strong sell alignment meeting 15 out of 17 doctrine criteria (88.24%). Buy scenario fails due to absence of bullish BOS, lack of bullish momentum, and overhead FVG resistance."
+            "buy_conditions_met": 15,
+            "sell_conditions_met": 2,
+            "confidence_percentage": "88.2%",
+            "dominant_bias_reason": "H4 macro trend remains strongly bullish following a liquidity sweep at 46132.61. M15 structure shifted bullish with BOS above 46950, supported by RSI at 68.0 momentum and clear FVG/demand confluence at 46850-46920."
           },
           "risk_profile": {
-            "expected_rr": "1:10",
+            "expected_rr": "1:14.5",
             "stop_type": "HTF structure invalidation (preemptive)",
             "note": "Preemptive entry captures full HTF continuation without waiting for wick confirmation."
           },
           "status": "PENDING - valid only if price taps predictive zone"
+        }
+      }
+    },
+    "EUR/USD": {
+      "asset_class": "forex",
+      "signal": {
+        "trade_signal_doctrine": {
+          "status": "NO TRADE",
+          "reason": "All evaluated timeframes (H4, H1, M15, M5) demonstrate neutral/sideways market structure with severe volatility compression (M15 ATR at 0.00039) and momentum equilibrium (M15 RSI at 49.2). Neither directional scenario satisfies the mandatory 80% (14/17) doctrine confidence threshold required to deploy a preemptive defensive staff limit order.",
+          "confidence_model": {
+            "total_doctrine_checks": 17,
+            "buy_conditions_met": 6,
+            "sell_conditions_met": 7,
+            "confidence_percentage": "41.2%",
+            "dominant_bias_reason": "The Sell scenario achieved a maximum score of 41.2% (7/17) supported by marginal lower swing highs on H4 (1.07386 down to 1.06783) and overhead supply around 1.0683-1.0695. The Buy scenario scored 35.3% (6/17) based on localized demand holding near 1.06632. Because both scenarios fall significantly below the strict 80% (14/17) requirement, the market lacks sufficient directional structure, displacement, and indicator alignment for high-RR preemptive execution."
+          }
         }
       }
     },
@@ -60,13 +70,13 @@
           "asset": "XAU/USD",
           "bias": "SELL",
           "trade_type": "SELL-LIMIT",
-          "entry_zone": "3602.50 - 3605.50",
-          "entry_price": "3603.50",
-          "invalidation_stop": "3606.80",
+          "entry_zone": "3607.50 - 3610.50",
+          "entry_price": "3608.80",
+          "invalidation_stop": "3613.50",
           "take_profit": {
-            "primary_tp": "3568.00",
-            "extreme_tp": "3530.00",
-            "risk_reward_ratio": "1:10.7"
+            "primary_tp": "3576.50",
+            "extreme_tp": "3558.80",
+            "risk_reward_ratio": "1:10"
           },
           "timeframes_used": [
             "H4",
@@ -76,21 +86,21 @@
           ],
           "entry_logic": "Preemptive entry at predicted wick-rejection zone (defensive staff) with tight SL; no waiting for confirmation.",
           "confluences": [
-            "Confluence 1: ICT / SMC (Bearish Order Block & FVG mitigation) combines with Supply and Demand Zones (M15 Supply Zone 3602.50-3605.50) and Break of Structure (M15 lower-low BOS below 3602.00) validated by Trend Indicators (H4 macro bearish trend alignment with EMA50/200 bearish structure and Ichimoku overhead resistance), establishing that the H4 markdown forces lower timeframe structural breakdown into the supply zone.",
-            "Confluence 2: Quarter Theory (rejection of major 3600.00 psychological level) integrates with MSNR / Malaysian SNR (3603.00-3605.00 horizontal resistance flip) and Candlestick Patterns (repeated upper rejection wicks on M15/M5 up to 3605.55) aligned with Momentum Indicators (M15 RSI at 43.1 remaining sub-50 neutral axis), proving that buyers lack momentum to sustain price above the quarter level.",
-            "Confluence 3: Fibonacci Retracement (0.618 Golden Ratio at 3603.80 measured from 3612.58 high to 3595.66 low) interacts with Chart Patterns (H1/M15 Lower High formation under 3612.58) and CRT / Candle Range Theory (range contraction at top of M15 range) supported by Volatility Indicators (M15 ATR of 4.5562 defining defensive staff boundaries), confirming volatility contraction before downward expansion.",
-            "Confluence 4: Trendline Breaks & Bounces (break and retest of M15 ascending micro-trendline at 3603.50) converges with Fair Value Gap (unmitigated M15 FVG 3602.60-3605.50) and ICT / SMC (internal liquidity sweep of buy-side stops) aligned with Volume Indicators (selling volume expansion on lower timeframe breakdown candles), indicating institutional seller defense at the gap.",
-            "Confluence 5: Standard Deviation (SD +1.5 upper deviation line at 3603.50 defensive staff) operates with Multi-Timeframe Alignment (H4 bearish trend overriding H1 counter-trend as M15/M5 shift bearish) and Supply and Demand Zones (defensive staff supply cluster) validated by Momentum Indicators (H1 MACD negative histogram divergence and Stochastic bearish turn), confirming HTF structural flow alignment."
+            "Confluence 1: ICT/SMC Order Block mitigation combines with H1 Supply Zone (3610.00 - 3612.50) and Quarter Theory resistance at $3610.00. This structural resistance intersects directly with M15 RSI(14) at extreme overbought levels (80.0), indicating buyer exhaustion at the premium defensive zone.",
+            "Confluence 2: HTF Bearish Break of Structure (BOS) aligns with H4/H1 descending Trendline resistance and Candle Range Theory (CRT) upper boundary rejection at 3611.02. Qualitative trend indicator alignment (H4 EMA50/200 positioned above price with Ichimoku cloud overhead) validates the macro bearish trajectory.",
+            "Confluence 3: 0.618 Fibonacci Retracement of the recent swing leg (3630.02 to 3568.75) sitting at 3606.60 converges with Malaysian SNR (MSNR) structural A-turn level and M15 Fair Value Gap (FVG) rebalancing. Volatility indicators (M15 ATR of 5.62755) place price at the upper Bollinger Band boundary, favoring a sharp downward mean reversion.",
+            "Confluence 4: Candlestick Pattern analysis across M15/M5 reveals persistent long upper wicks between 3608.40 and 3611.02, forming an H1 bearish flag Chart Pattern inside the secondary Supply Zone. Volume indicators qualitatively demonstrate declining upside expansion volume, confirming lack of institutional buying interest.",
+            "Confluence 5: Liquidity Sweep above internal lower highs sweeps retail stop losses into the $3612.50 Quarter Theory level while MSNR support-turned-resistance defends the zone. Qualitative momentum indicators (Stochastic and CCI rolling over from overbought territories) reinforce the high-probability predictive wick-rejection entry."
           ],
           "confidence_model": {
             "total_doctrine_checks": 17,
             "buy_conditions_met": 2,
             "sell_conditions_met": 15,
             "confidence_percentage": "88.24%",
-            "dominant_bias_reason": "H4 macro downtrend dominates following H1 counter-trend exhaustion at 3612.58. M15 RSI at 43.1, lower timeframe BOS, unmitigated M15 FVG/Supply zone, and rejection of 3600.00 quarter level align 15 of 17 doctrine concepts in favor of a preemptive SELL-LIMIT at the 3603.50 defensive staff."
+            "dominant_bias_reason": "Macro H4 and H1 bearish trends combined with an extreme M15 RSI overbought reading (80.0) at the 0.618 Fib / H1 Supply Zone (3608 - 3611) provide a high-probability predictive defensive staff setup for a preemptive Sell Limit."
           },
           "risk_profile": {
-            "expected_rr": "1:10.7",
+            "expected_rr": "1:10",
             "stop_type": "HTF structure invalidation (preemptive)",
             "note": "Preemptive entry captures full HTF continuation without waiting for wick confirmation."
           },
