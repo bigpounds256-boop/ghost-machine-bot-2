@@ -1,23 +1,62 @@
 {
-  "generated_at": "2026-12-22 19:47 UTC",
+  "generated_at": "2026-12-23 00:09 UTC",
   "doctrine": "Preemptive Predictive Wick-Rejection / Defensive Staff",
   "results": {
     "BTC/USD": {
       "asset_class": "crypto",
       "signal": {
-        "error": "503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash:generateContent"
+        "error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)"
       }
     },
     "EUR/USD": {
       "asset_class": "forex",
       "signal": {
-        "error": "503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash:generateContent"
+        "error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)"
       }
     },
     "XAU/USD": {
       "asset_class": "metals",
       "signal": {
-        "error": "503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash:generateContent"
+        "trade_signal_doctrine": {
+          "asset": "XAU/USD",
+          "bias": "SELL",
+          "trade_type": "SELL-LIMIT",
+          "entry_zone": "3606.50 - 3608.68",
+          "entry_price": "3607.50",
+          "invalidation_stop": "3610.50",
+          "take_profit": {
+            "primary_tp": "3575.00",
+            "extreme_tp": "3550.00",
+            "risk_reward_ratio": "1:10.8"
+          },
+          "timeframes_used": [
+            "H4",
+            "H1",
+            "M15",
+            "M5"
+          ],
+          "entry_logic": "Preemptive entry at predicted wick-rejection zone (defensive staff) with tight SL; no waiting for confirmation.",
+          "confluences": [
+            "Confluence 1: ICT/SMC Premium Array + H1 Supply Zone + Quarter Theory (3600/3610) interacting with H4/H1 EMA50/200 dynamic trend resistance. Price pushed into the H1 bearish supply zone at 3606.50-3608.68, overlapping the 3610 Quarter Level where smart money mitigates short positions while dynamic trend averages reject upward expansion.",
+            "Confluence 2: HTF Bearish Break of Structure (BOS) + Fair Value Gap (FVG) mitigation + Malaysian SNR (3604.50 support flipped to resistance) validated by M15 RSI (64.9) overbought rollover. The retracement into 3607.50 fills the unmitigated H1 FVG from the breakdown below the 3612.00 MSNR pivot, while M15 RSI shows momentum exhaustion at 64.9 turning lower.",
+            "Confluence 3: Candle Range Theory (CRT) high sweep at 3608.68 + M15 Candlestick upper wick rejection wicks + H4 Bearish Trendline bounce coupled with M15 ATR volatility expansion. The test of 3608.68 pushed +1.8x M15 ATR (3.0401) above the mean to sweep internal liquidity before leaving sharp upper wicks directly against the primary H4 descending trendline.",
+            "Confluence 4: 0.618 - 0.786 Fibonacci Golden Zone (3600.40 - 3609.28) + M15 Bearish Flag pattern completion + ICT Buy-side Liquidity Sweep aligned with Upper Bollinger Band rejection. The corrective rally into 3607.50 hit the 0.618-0.786 Fib retracement of the 3620.70-3567.60 impulse, Tagging the upper Bollinger Band to complete a classical bear flag.",
+            "Confluence 5: Multi-timeframe Alignment (H4 dominant Bearish trend overriding M15 counter-pullback) + Quarter Theory defensive staff + VPVR low volume node overhead combined with HTF MACD bearish momentum dominance. H4 macro structure remains firmly bearish while VPVR highlights thin trading volume above 3608.68, confirming institutional selling dominance."
+          ],
+          "confidence_model": {
+            "total_doctrine_checks": 17,
+            "buy_conditions_met": 5,
+            "sell_conditions_met": 15,
+            "confidence_percentage": "88.24%",
+            "dominant_bias_reason": "H4 macro bearish trend aligned with M15/H1 retracement exhaustion into H1 FVG, 0.618-0.786 Fib golden ratio level, 3610 Quarter Theory resistance, and M15 upper wick rejection defensive staff zone."
+          },
+          "risk_profile": {
+            "expected_rr": "1:10.8",
+            "stop_type": "HTF structure invalidation (preemptive)",
+            "note": "Preemptive entry captures full HTF continuation without waiting for wick confirmation."
+          },
+          "status": "PENDING - valid only if price taps predictive zone"
+        }
       }
     }
   }
