@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24 04:22 UTC",
+  "generated_at": "2026-12-24 11:51 UTC",
   "doctrine": "Preemptive Predictive Wick-Rejection / Defensive Staff",
   "results": {
     "BTC/USD": {
@@ -11,13 +11,23 @@
     "EUR/USD": {
       "asset_class": "forex",
       "signal": {
-        "error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)"
+        "trade_signal_doctrine": {
+          "status": "NO TRADE",
+          "reason": "All timeframes (H4, H1, M15, M5) are explicitly sideways/neutral with compressed volatility (M15 ATR of 0.00052). Neither the Buy nor Sell scenario reaches the mandatory 80% confidence threshold (minimum 14/17 aligned concepts) due to a complete lack of multi-timeframe structural trend alignment, absent directional volume, and range-bound price action lacking a clear HTF Break of Structure (BOS) or high-probability predictive defensive staff zone.",
+          "confidence_model": {
+            "total_doctrine_checks": 17,
+            "buy_conditions_met": 7,
+            "sell_conditions_met": 8,
+            "confidence_percentage": "47.1%",
+            "dominant_bias_reason": "Neutral MTF alignment across H4/H1/M15/M5 combined with low volatility and conflicting short-term momentum signals inside the 1.0670-1.0700 range prevents establishing an 80%+ high-confidence directional bias."
+          }
+        }
       }
     },
     "XAU/USD": {
       "asset_class": "metals",
       "signal": {
-        "error": "503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash:generateContent"
+        "error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)"
       }
     }
   }
