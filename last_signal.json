@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23 23:50 UTC",
+  "generated_at": "2026-12-24 04:22 UTC",
   "doctrine": "Preemptive Predictive Wick-Rejection / Defensive Staff",
   "results": {
     "BTC/USD": {
@@ -11,17 +11,7 @@
     "EUR/USD": {
       "asset_class": "forex",
       "signal": {
-        "trade_signal_doctrine": {
-          "status": "NO TRADE",
-          "reason": "Neither the Buy nor Sell scenario achieves the mandatory 80% confidence threshold (at least 14 of 17 doctrine concepts aligned). H4, H1, M15, and M5 timeframes are all classified as sideways/neutral, indicating a lack of multi-timeframe directional trend alignment. Additionally, low volatility (M15 ATR 0.00069) and neutral momentum (M15 RSI 47.1) during holiday consolidation prevent establishing a high-probability predictive defensive staff entry.",
-          "confidence_model": {
-            "total_doctrine_checks": 17,
-            "buy_conditions_met": 4,
-            "sell_conditions_met": 11,
-            "confidence_percentage": "64.7%",
-            "dominant_bias_reason": "The Sell scenario dominated due to upper wick liquidity sweeps (1.07071 rejection), supply zone response, and M5 structure failure, but failed to reach the 80% threshold due to neutral multi-timeframe trend alignment, missing volume confirmation, and flat trend/momentum indicator signals."
-          }
-        }
+        "error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)"
       }
     },
     "XAU/USD": {
