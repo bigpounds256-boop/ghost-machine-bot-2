@@ -1,61 +1,42 @@
 {
-  "generated_at": "2026-12-24 18:11 UTC",
+  "generated_at": "2026-12-24 22:50 UTC",
   "doctrine": "Preemptive Predictive Wick-Rejection / Defensive Staff",
   "results": {
     "BTC/USD": {
       "asset_class": "crypto",
       "signal": {
-        "error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)"
+        "error": "503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash:generateContent"
       }
     },
     "EUR/USD": {
       "asset_class": "forex",
       "signal": {
-        "error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)"
+        "trade_signal_doctrine": {
+          "status": "NO TRADE",
+          "reason": "Market is in an extreme low-volatility holiday consolidation (Dec 24-25) across all timeframes (H4, H1, M15, M5 all neutral/sideways) with an exceptionally low M15 ATR of 0.00028 (2.8 pips). Price is tightly bound between 1.07015 and 1.07072 without clear directional HTF BOS, unmitigated FVG displacement, or volume expansion. Neither scenario reaches the mandatory 80% confidence threshold (requires at least 14/17 doctrine checks met).",
+          "confidence_model": {
+            "total_doctrine_checks": 17,
+            "buy_conditions_met": 5,
+            "sell_conditions_met": 4,
+            "confidence_percentage": "Buy: 29.41%, Sell: 23.53%",
+            "dominant_bias_reason": "All timeframes show neutral market structure and suppressed volatility. Lacking HTF trend alignment, clear liquidity sweeps, or structural displacement necessary to construct a high-probability predictive defensive staff."
+          }
+        }
       }
     },
     "XAU/USD": {
       "asset_class": "metals",
       "signal": {
         "trade_signal_doctrine": {
-          "asset": "XAU/USD",
-          "bias": "BUY",
-          "trade_type": "BUY-LIMIT",
-          "entry_zone": "3626.50 - 3629.50",
-          "entry_price": "3628.50",
-          "invalidation_stop": "3623.50",
-          "take_profit": {
-            "primary_tp": "3662.00",
-            "extreme_tp": "3678.50",
-            "risk_reward_ratio": "1:10"
-          },
-          "timeframes_used": [
-            "H4",
-            "H1",
-            "M15",
-            "M5"
-          ],
-          "entry_logic": "Preemptive entry at predicted wick-rejection zone (defensive staff) with tight SL; no waiting for confirmation.",
-          "confluences": [
-            "Confluence 1: ICT/SMC discount mitigation, H1 Supply/Demand zone absorption, and H4 Break of Structure (BOS) interact with Trend Indicators (H4 EMA50/200 alignment and positive MACD). The macro H4 bullish expansion to 3663.22 established a structural higher high; the subsequent pullback into the 3626.50-3629.50 unmitigated demand zone aligns with HTF EMA dynamic support to fuel institutional re-accumulation.",
-            "Confluence 2: Malaysian SNR (MSNR) support flip, Candlestick Patterns (lower wick absorption), and Candle Range Theory (CRT H4 candle range low) interact with Volatility Indicators (M15 ATR 5.68768 and Lower Bollinger/Keltner channel boundary). Historical H4 resistance at 3629.50 flips into strong support at the lower boundary of the active CRT range, where volatility expansion at the -2 SD lower band triggers immediate defensive staff wick-rejection mechanics.",
-            "Confluence 3: 0.382 Fibonacci Retracement level (3629.86), Quarter Theory 3625.00 Major level, and Chart Patterns (bull flag consolidation) interact with Momentum Indicators (M15 RSI 48.8). Retracement of the 3575.90\u20133663.22 move lands directly on the 0.382 Fib and 3625 QT level, while M15 RSI at 48.8 indicates downside exhaustion, signaling high probability for a preemptive bounce.",
-            "Confluence 4: M15 Fair Value Gap (FVG) fill, ICT/SMC buy-side liquidity target above 3663.22, and Trendline Bounce from 3575.90 interact with Volume Indicators (VPVR High Volume Node and Accumulation/Distribution). The correction mitigates the bullish M15 FVG around 3628.00 along the ascending trendline, where volume profile confirms aggressive institutional absorption preparing to sweep liquidity resting above 3663.22.",
-            "Confluence 5: Standard Deviation (-2.0 SD mean reversion target), Fibonacci Circles geometry, and M15 CRT range expansion interact with Momentum Indicators (Oversold Stochastic and CCI alignment). Price reaching the -2.0 SD lower threshold intersects key geometric time/price circles, causing oversold momentum indicators to align for a swift defensive staff reaction."
-          ],
+          "status": "NO TRADE",
+          "reason": "Severe multi-timeframe trend conflict (H4 bullish vs H1 bearish), extreme volatility compression (M15 ATR 0.84445 during low-liquidity holiday trading), neutral momentum (M15 RSI 48.0), and lack of structural alignment across the 17 doctrine concepts. Neither Buy nor Sell scenarios meet the mandatory 80% confidence threshold.",
           "confidence_model": {
             "total_doctrine_checks": 17,
-            "buy_conditions_met": 15,
-            "sell_conditions_met": 4,
-            "confidence_percentage": "88.24%",
-            "dominant_bias_reason": "H4 macro bullish trend remains dominant with structural BOS. Retracement into the 0.382 Fib (3629.86), 3625.00 Quarter Level, MSNR support flip, and M15 FVG provides extreme confluence (88.24% buy vs 23.53% sell confidence)."
-          },
-          "risk_profile": {
-            "expected_rr": "1:10",
-            "stop_type": "HTF structure invalidation (preemptive)",
-            "note": "Preemptive entry captures full HTF continuation without waiting for wick confirmation."
-          },
-          "status": "PENDING - valid only if price taps predictive zone"
+            "buy_conditions_met": 6,
+            "sell_conditions_met": 8,
+            "confidence_percentage": "47.1%",
+            "dominant_bias_reason": "Sell scenario leads with 8/17 aligned checks (47.1%) due to H1 bearish trend and descending lower highs (3663.22 -> 3649.07 -> 3641.26). Buy scenario holds 6/17 checks (35.3%) supported by H4 bullish trend and 0.618 Fib defense around 3627.78. Neither direction achieves the required 80% (14/17) doctrine threshold needed for a predictive defensive staff pending order."
+          }
         }
       }
     }
