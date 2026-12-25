@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25 02:55 UTC",
+  "generated_at": "2026-12-25 09:47 UTC",
   "doctrine": "Preemptive Predictive Wick-Rejection / Defensive Staff",
   "results": {
     "BTC/USD": {
@@ -9,12 +9,12 @@
           "asset": "BTC/USD",
           "bias": "BUY",
           "trade_type": "BUY-LIMIT",
-          "entry_zone": "49150.00 - 49250.00",
-          "entry_price": "49210.00",
-          "invalidation_stop": "49050.00",
+          "entry_zone": "49950.00 - 50050.00",
+          "entry_price": "50020.00",
+          "invalidation_stop": "49780.00",
           "take_profit": {
-            "primary_tp": "49950.00",
-            "extreme_tp": "50800.00",
+            "primary_tp": "52420.00",
+            "extreme_tp": "53500.00",
             "risk_reward_ratio": "1:10"
           },
           "timeframes_used": [
@@ -25,18 +25,18 @@
           ],
           "entry_logic": "Preemptive entry at predicted wick-rejection zone (defensive staff) with tight SL; no waiting for confirmation.",
           "confluences": [
-            "Confluence 1: SMC/ICT unmitigated bullish order block, Demand Zone (49150-49250), and Quarter Theory (49250 key level) align with H4/H1 EMA dynamic support and Ichimoku green cloud, driving institutional order flow absorption at the defensive staff.",
-            "Confluence 2: M15 Fair Value Gap (FVG) mitigation intersects an HTF Break of Structure (BOS) retest and MSNR horizontal support, while M15 RSI (60.7) confirms active momentum reset above neutral territory.",
-            "Confluence 3: Candle Range Theory (CRT) lower range boundary coincides with predictive lower-wick rejections along the ascending trendline within M15 ATR (189.95) volatility bands, containing downside risk.",
-            "Confluence 4: Bullish flag chart pattern merges with the 0.382-0.50 Fibonacci retracement confluence near 49210, supported by VPVR High Volume Node accumulation defending the resting limit zone.",
-            "Confluence 5: Standard Deviation -1SD projection targets the sell-side liquidity sweep level around 49100-49200 prior to expansion, validated by MACD positive alignment and multi-timeframe bullish trend structure."
+            "Confluence 1: ICT/SMC unmitigated FVG and bullish Order Block (49,950 - 50,050) created during the impulsive expansion to 50,402 interact with M15 Demand Zone boundaries post-Break of Structure (BOS) above 50,261.71. M15 ATR (248.96) volatility expansion confirms genuine directional strength, ensuring institutional liquidity resting in this zone will trigger a sharp defensive wick rejection.",
+            "Confluence 2: Major 50,000 Quarter Level (QT) aligns with Malaysian SNR (MSNR) wick-rejection flip support and the 1.0 Standard Deviation defensive staff threshold. M15 RSI at 65.6 demonstrates strong bullish momentum without being overbought, driving algorithmic buy orders to defend the 50,000 key psychological level.",
+            "Confluence 3: Fibonacci Retracement 0.5 - 0.618 golden pocket (49,980 - 50,050) calculated from the 49,590 swing low to 50,402 high coincides with ascending trendline support and lower wick candlestick rejection patterns on M15/M5. Bullish EMA 50/200 trend indicator alignment across H4/H1 provides macro baseline dynamic support.",
+            "Confluence 4: Candle Range Theory (CRT) H4 expansion phase breaks out of an ascending triangle chart pattern, sweeping sell-side liquidity above 50,260 before retracing. Volume expansion on breakout candles validates high-volume node absorption at the defensive staff shelf.",
+            "Confluence 5: Fibonacci Circles geometry arcs intersect the 49,980 - 50,020 predictive rejection node, reinforced by MACD and AO positive momentum histogram expansion. This multi-indicator momentum alignment validates a preemptive limit entry before candle close."
           ],
           "confidence_model": {
             "total_doctrine_checks": 17,
             "buy_conditions_met": 15,
             "sell_conditions_met": 2,
-            "confidence_percentage": "88.2%",
-            "dominant_bias_reason": "HTF trends across H4, H1, and M15 are solidly bullish with clear structure, FVG mitigation at 49150-49250, and strong multi-indicator alignment supporting a preemptive defensive staff buy order."
+            "confidence_percentage": "88.24%",
+            "dominant_bias_reason": "Strong multi-timeframe bullish alignment (H4/H1/M15/M5) reinforced by HTF Break of Structure above 50,261.71, M15 ATR expansion (248.96), RSI momentum (65.6), and heavy confluence around the 50,000 Major Quarter level, M15 FVG, and 0.5-0.618 Fib retracement defensive staff."
           },
           "risk_profile": {
             "expected_rr": "1:10",
@@ -52,13 +52,13 @@
       "signal": {
         "trade_signal_doctrine": {
           "status": "NO TRADE",
-          "reason": "All evaluated timeframes (H4, H1, M15, M5) display a sideways/neutral market structure with tight volatility contraction (M15 ATR 0.00103) and neutral momentum (M15 RSI 41.5). Price action is tightly compressed around the Quarter Theory 1.07000 pivot level without an established HTF Break of Structure (BOS) or unmitigated directional FVG/SMC order block, preventing either directional scenario from reaching the mandatory 80% confidence threshold.",
+          "reason": "EUR/USD is locked in an ultra-tight, low-volatility holiday range (2026-12-25) with neutral trend alignments across all timeframes (H4, H1, M15, M5). M15 ATR is severely compressed at 0.00063 (6.3 pips) and M15 RSI sits at 50.2. There is no clear HTF Break of Structure (BOS), clear liquidity sweep, or validated defensive staff zone offering a realistic 1:10+ risk-to-reward ratio.",
           "confidence_model": {
             "total_doctrine_checks": 17,
             "buy_conditions_met": 5,
             "sell_conditions_met": 6,
-            "confidence_percentage": "35.3%",
-            "dominant_bias_reason": "The Sell scenario scored highest at 6/17 (35.3%) based on upper wick rejections near 1.0709-1.0718, supply zone resistance, and a sub-50 RSI reading (41.5). The Buy scenario scored 5/17 (29.4%) based on demand holding near the 1.0687-1.0690 liquidity sweep low. Both scenarios fail the 80% (14/17) execution threshold due to identical sideways MTF trends, low volatility squeeze, flat volume/momentum indicators, and lack of definitive structural continuation."
+            "confidence_percentage": "35.3% (Sell) / 29.4% (Buy)",
+            "dominant_bias_reason": "Neither scenario reaches the required 80% confidence threshold (minimum 14/17 concept alignments). Price action demonstrates extreme volume/momentum contraction and complete structural neutrality."
           }
         }
       }
@@ -66,17 +66,7 @@
     "XAU/USD": {
       "asset_class": "metals",
       "signal": {
-        "trade_signal_doctrine": {
-          "status": "NO TRADE",
-          "reason": "Neither Buy (17.65%) nor Sell (47.06%) scenario reaches the required 80% confidence threshold (14/17 aligned concepts). Market context shows extreme holiday consolidation on 2026-12-25 with low volatility (M15 ATR 0.715). H4 trend is bullish, but lower timeframes (H1, M15, M5) are sideways. Severe M15 RSI overbought reading (86.5) creates a conflict against the HTF bullish trend, preventing a valid predictive defensive staff setup in either direction.",
-          "confidence_model": {
-            "total_doctrine_checks": 17,
-            "buy_conditions_met": 3,
-            "sell_conditions_met": 8,
-            "confidence_percentage": "47.06%",
-            "dominant_bias_reason": "Sell scenario achieves higher confluence (8/17) due to M15 RSI overbought (86.5), 0.618 Fibonacci retracement around 3641, upper Standard Deviation band cap, and local MSNR resistance. However, it fails doctrine execution thresholds because H4 trend remains bullish, structure lacks lower timeframe BOS confirmation, and volume/ATR profiles indicate holiday stagnation."
-          }
-        }
+        "error": "503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash:generateContent"
       }
     }
   }
