@@ -1,33 +1,33 @@
 {
-  "generated_at": "2026-12-26 02:00 UTC",
+  "generated_at": "2026-12-26 08:10 UTC",
   "doctrine": "Preemptive Predictive Wick-Rejection / Defensive Staff",
   "results": {
     "BTC/USD": {
       "asset_class": "crypto",
       "signal": {
-        "error": "503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash:generateContent"
+        "error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)"
       }
     },
     "EUR/USD": {
       "asset_class": "forex",
       "signal": {
-        "trade_signal_doctrine": {
-          "status": "NO TRADE",
-          "reason": "Severe multi-timeframe trend conflict (H4 bullish vs M15 bearish, with H1 and M5 sideways) combined with extreme two-sided wick expansion (1.0647 low to 1.07557 high on M15/M5) prevents establishing a high-probability predictive defensive staff zone. Both Buy and Sell scenarios fail to reach the mandatory 80% confidence threshold (minimum 14/17 concept alignments required).",
-          "confidence_model": {
-            "total_doctrine_checks": 17,
-            "buy_conditions_met": 7,
-            "sell_conditions_met": 7,
-            "confidence_percentage": "41.2%",
-            "dominant_bias_reason": "Multi-timeframe structure is fragmented (H4 bullish vs M15 bearish), M15 RSI is neutral-bearish at 41.5, volume is unconfirmed (N/A), and recent price action exhibits aggressive bidirectional stop runs, invalidating tight HTF defensive staff entry logic."
-          }
-        }
+        "error": "503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash:generateContent"
       }
     },
     "XAU/USD": {
       "asset_class": "metals",
       "signal": {
-        "error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)"
+        "trade_signal_doctrine": {
+          "status": "NO TRADE",
+          "reason": "Market is in severe price compression around 3639.78 across H1, M15, and M5 timeframes with neutral RSI (52.5) and flat momentum. While H4 maintains a macro bullish trend, H1/M15/M5 are sideways/neutral, breaking multi-timeframe alignment. There is no clear lower-timeframe Break of Structure (BOS), fresh unmitigated Fair Value Gap (FVG), or defined defensive staff wick-rejection zone offering a clear high-probability entry.",
+          "confidence_model": {
+            "total_doctrine_checks": 17,
+            "buy_conditions_met": 6,
+            "sell_conditions_met": 5,
+            "confidence_percentage": "35.29% Buy / 29.41% Sell",
+            "dominant_bias_reason": "Neither Buy nor Sell scenario meets the mandatory 80% confidence threshold (minimum 14 of 17 concepts aligned). The H4 bullish structure is negated on lower timeframes by sideways drift, doji clusters, neutral RSI/MACD/ADX alignment, and lack of distinct liquidity sweeps or structural confirmation."
+          }
+        }
       }
     }
   }
