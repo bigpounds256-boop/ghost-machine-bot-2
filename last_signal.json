@@ -1,23 +1,33 @@
 {
-  "generated_at": "2026-12-26 19:16 UTC",
+  "generated_at": "2026-12-26 22:51 UTC",
   "doctrine": "Preemptive Predictive Wick-Rejection / Defensive Staff",
   "results": {
     "BTC/USD": {
       "asset_class": "crypto",
       "signal": {
-        "error": "503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash:generateContent"
+        "error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)"
       }
     },
     "EUR/USD": {
       "asset_class": "forex",
       "signal": {
-        "error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)"
+        "error": "503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash:generateContent"
       }
     },
     "XAU/USD": {
       "asset_class": "metals",
       "signal": {
-        "error": "503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash:generateContent"
+        "trade_signal_doctrine": {
+          "status": "NO TRADE",
+          "reason": "Market is in extreme low-volatility consolidation with M15 ATR at 0.21616 and price tightly compressed between 3639.65 and 3639.88 across H1, M15, and M5 timeframes. Lack of directional structure, absent FVG/BOS triggers, and neutral momentum (M15 RSI 53.3) prevent either scenario from reaching the mandatory 80% confidence threshold.",
+          "confidence_model": {
+            "total_doctrine_checks": 17,
+            "buy_conditions_met": 7,
+            "sell_conditions_met": 5,
+            "confidence_percentage": "41.18%",
+            "dominant_bias_reason": "Macro H4 remains structurally bullish above 3575.90, but low-volume lower timeframe flatlining lacks the required confluence of ICT liquidity sweeps, BOS, active defensive staff zones, and volume/momentum confirmation to validate an executable preemptive order."
+          }
+        }
       }
     }
   }
