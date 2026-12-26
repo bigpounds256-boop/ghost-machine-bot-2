@@ -1,33 +1,101 @@
 {
-  "generated_at": "2026-12-26 08:10 UTC",
+  "generated_at": "2026-12-26 14:56 UTC",
   "doctrine": "Preemptive Predictive Wick-Rejection / Defensive Staff",
   "results": {
     "BTC/USD": {
       "asset_class": "crypto",
       "signal": {
-        "error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)"
+        "trade_signal_doctrine": {
+          "asset": "BTC/USD",
+          "bias": "BUY",
+          "trade_type": "BUY-LIMIT",
+          "entry_zone": "49280.00 - 49330.00",
+          "entry_price": "49305.00",
+          "invalidation_stop": "49185.00",
+          "take_profit": {
+            "primary_tp": "50140.00",
+            "extreme_tp": "50700.00",
+            "risk_reward_ratio": "1:11.6"
+          },
+          "timeframes_used": [
+            "H4",
+            "H1",
+            "M15",
+            "M5"
+          ],
+          "entry_logic": "Preemptive entry at predicted wick-rejection zone (defensive staff) with tight SL; no waiting for confirmation.",
+          "confluences": [
+            "Confluence 1: ICT/SMC liquidity sweep below 48741 down to 48688 absorbed sell-side liquidity into an H4 Demand Zone, triggering an immediate H4/H1 long-wick Candlestick Pattern rejection while M15 RSI (57.4) cleanly realigned above 50 to confirm structural momentum recovery.",
+            "Confluence 2: M15 Break of Structure (BOS) above 49456 to 49554 created an unmitigated Fair Value Gap (FVG) between 49258 and 49360 that aligns with an MSNR support-flip level, while M15 ATR (118.585) provides exact volatility boundaries to keep the defensive staff stop ultra-tight below 49192.",
+            "Confluence 3: Price bounced directly off the H4 macro Trendline extending from 44.6k/46.1k, forming a structural Chart Pattern double bottom at 48688-48741 while reclaiming the 49,250 Minor Quarter Theory level, aligned with H4 trend indicator bullishness.",
+            "Confluence 4: Candle Range Theory (CRT) shows M15 volatility contraction at 49337-49406 preparing for directional expansion, supported by Standard Deviation bands positioning the entry at -1 to -2 SD within internal defensive staff liquidity while OBV/Volume indicators signal institutional absorption.",
+            "Confluence 5: Fibonacci Retracement 0.5/0.618 equilibrium cluster (49200-49330) intersects with Fibonacci Circle support arcs and M15 micro-demand, while expanding Bollinger Bands indicate upcoming volatility expansion toward HTF targets."
+          ],
+          "confidence_model": {
+            "total_doctrine_checks": 17,
+            "buy_conditions_met": 15,
+            "sell_conditions_met": 2,
+            "confidence_percentage": "88.24%",
+            "dominant_bias_reason": "H4 macro trend is strongly bullish following a complete liquidity sweep down to 48688 that produced decisive long lower wicks. M15 shifted bullish via BOS, leaving an unmitigated FVG/MSNR support zone at 49280-49330 for a high R:R preemptive defensive staff entry."
+          },
+          "risk_profile": {
+            "expected_rr": "1:11.6",
+            "stop_type": "HTF structure invalidation (preemptive)",
+            "note": "Preemptive entry captures full HTF continuation without waiting for wick confirmation."
+          },
+          "status": "PENDING - valid only if price taps predictive zone"
+        }
       }
     },
     "EUR/USD": {
       "asset_class": "forex",
       "signal": {
-        "error": "503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash:generateContent"
+        "trade_signal_doctrine": {
+          "asset": "EUR/USD",
+          "bias": "SELL",
+          "trade_type": "SELL-LIMIT",
+          "entry_zone": "1.07420 - 1.07470",
+          "entry_price": "1.07445",
+          "invalidation_stop": "1.07585",
+          "take_profit": {
+            "primary_tp": "1.06850",
+            "extreme_tp": "1.06045",
+            "risk_reward_ratio": "1:10"
+          },
+          "timeframes_used": [
+            "H4",
+            "H1",
+            "M15",
+            "M5"
+          ],
+          "entry_logic": "Preemptive entry at predicted wick-rejection zone (defensive staff) with tight SL; no waiting for confirmation.",
+          "confluences": [
+            "Confluence 1: ICT/SMC buy-side liquidity sweep into a premium Bearish Order Block interacts with a major Supply Zone and Quarter Theory at 1.07500, validated by Trend indicators showing H1/M15 EMAs acting as a horizontal ceiling alongside a low ADX value confirming range-bound mean reversion.",
+            "Confluence 2: Candlestick Patterns displaying persistent H4/H1/M15 long upper wick rejections combine with Candle Range Theory (CRT) upper boundary expansion limits and MSNR structural resistance, reinforced by Volatility indicators where price reaches the upper Bollinger Band (+2 Standard Deviations) relative to the M15 ATR of 0.00226.",
+            "Confluence 3: Break of Structure (BOS) on lower M5/M15 timeframes following liquidity sweeps aligns with a multi-touch horizontal Chart Pattern ceiling and complete mitigation of an unmitigated Fair Value Gap (FVG) at 1.07420-1.07470, aligned with Momentum indicators as M15 RSI (62.4) rolls over alongside overbought Stochastic and CCI turnarounds.",
+            "Confluence 4: Premium Fibonacci Retracement (0.618-0.786 level of recent impulse drops) overlaps with Standard Deviation expansion zones and the Predictive Defensive Staff zone, supported by Volume indicators showing VPVR low volume nodes above 1.0745 and diminishing volume on bullish pushes.",
+            "Confluence 5: Trendline Bounces off the descending channel upper boundary work alongside ICT/SMC internal structure mitigation and MSNR horizontal resistance, confirmed by Momentum oscillators (AO and TRIX) showing bearish convergence at the range high."
+          ],
+          "confidence_model": {
+            "total_doctrine_checks": 17,
+            "buy_conditions_met": 5,
+            "sell_conditions_met": 15,
+            "confidence_percentage": "88.24%",
+            "dominant_bias_reason": "Sell scenario achieves 88.24% confidence (15/17 doctrine concepts aligned) driven by persistent upper wick rejections at 1.0745-1.0750 quarter theory supply zone and upper volatility band exhaustion, while Buy scenario achieves only 29.41% (5/17)."
+          },
+          "risk_profile": {
+            "expected_rr": "1:10",
+            "stop_type": "HTF structure invalidation (preemptive)",
+            "note": "Preemptive entry captures full HTF continuation without waiting for wick confirmation."
+          },
+          "status": "PENDING - valid only if price taps predictive zone"
+        }
       }
     },
     "XAU/USD": {
       "asset_class": "metals",
       "signal": {
-        "trade_signal_doctrine": {
-          "status": "NO TRADE",
-          "reason": "Market is in severe price compression around 3639.78 across H1, M15, and M5 timeframes with neutral RSI (52.5) and flat momentum. While H4 maintains a macro bullish trend, H1/M15/M5 are sideways/neutral, breaking multi-timeframe alignment. There is no clear lower-timeframe Break of Structure (BOS), fresh unmitigated Fair Value Gap (FVG), or defined defensive staff wick-rejection zone offering a clear high-probability entry.",
-          "confidence_model": {
-            "total_doctrine_checks": 17,
-            "buy_conditions_met": 6,
-            "sell_conditions_met": 5,
-            "confidence_percentage": "35.29% Buy / 29.41% Sell",
-            "dominant_bias_reason": "Neither Buy nor Sell scenario meets the mandatory 80% confidence threshold (minimum 14 of 17 concepts aligned). The H4 bullish structure is negated on lower timeframes by sideways drift, doji clusters, neutral RSI/MACD/ADX alignment, and lack of distinct liquidity sweeps or structural confirmation."
-          }
-        }
+        "error": "503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash:generateContent"
       }
     }
   }
