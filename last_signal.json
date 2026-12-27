@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27 02:12 UTC",
+  "generated_at": "2026-12-27 08:48 UTC",
   "doctrine": "Preemptive Predictive Wick-Rejection / Defensive Staff",
   "results": {
     "BTC/USD": {
@@ -12,44 +12,15 @@
       "asset_class": "forex",
       "signal": {
         "trade_signal_doctrine": {
-          "asset": "EUR/USD",
-          "bias": "BUY",
-          "trade_type": "BUY-LIMIT",
-          "entry_zone": "1.07210 - 1.07240",
-          "entry_price": "1.07225",
-          "invalidation_stop": "1.07160",
-          "take_profit": {
-            "primary_tp": "1.07450",
-            "extreme_tp": "1.07900",
-            "risk_reward_ratio": "1:10.4"
-          },
-          "timeframes_used": [
-            "H4",
-            "H1",
-            "M15",
-            "M5"
-          ],
-          "entry_logic": "Preemptive entry at predicted wick-rejection zone (defensive staff) with tight SL; no waiting for confirmation.",
-          "confluences": [
-            "Confluence 1: The H4 structural bullish expansion generated an M15 Break of Structure (BOS), establishing an ICT/SMC Bullish Order Block within an M15 Demand Zone at 1.07210\u20131.07240. Retracements into this block perform a liquidity sweep above demand, supported causally by the H4 EMA50/200 bullish slope and Ichimoku Kumo alignment providing multi-timeframe trend confluence.",
-            "Confluence 2: An unmitigated M15 Fair Value Gap (FVG) between 1.07217 and 1.07250 intersects directly with the lower boundary of the H4 Candle Range (CRT low 1.07217). The M15 ATR(14) of 0.0014 projects volatility bounds matching lower Bollinger Band support, triggering preemptive buying interest that produces lower wick rejection patterns at the defensive staff.",
-            "Confluence 3: The 1.07250 Quarter Level (QT sub-level) acts as psychological support, re-testing Malaysian SNR (MSNR) horizontal support at 1.07220 and bouncing off the ascending M15 trendline (connecting 1.06976, 1.07105, 1.07140, 1.07217). This price action setup aligns causally with momentum indicators as M15 RSI(14) holds bullish at 59.4 and Stochastic turns upward.",
-            "Confluence 4: An M15/H1 Ascending Triangle chart pattern is coiling directly below HTF buy-side liquidity at 1.07450\u20131.07478. The structural accumulation is validated momentum-wise by MACD histogram maintaining positive territory above its signal line and Awesome Oscillator showing bullish histogram bars.",
-            "Confluence 5: The 0.618 Fibonacci retracement level of the intraday swing (1.07140 to 1.07391) rests at 1.07236, overlapping with the -1.0 Standard Deviation band projection at 1.07220 within intraday Demand. Volume indicators validate this zone via VPVR High Volume Node accumulation and rising Accumulation/Distribution alongside positive CMF."
-          ],
+          "status": "NO TRADE",
+          "reason": "All evaluated timeframes (H4, H1, M15, M5) present sideways/neutral trend structure with M15 ATR(14) compressed at 0.00123 and M15 RSI(14) neutral at 51.6. Price action remains bound within a tight range (1.0695 - 1.0745) around the 1.0725 Quarter level without clear HTF Break of Structure (BOS), unmitigated FVG, or a high-probability predictive defensive staff zone. Neither Buy nor Sell scenarios reach the required 80% confidence threshold (minimum 14/17 doctrine conditions met).",
           "confidence_model": {
             "total_doctrine_checks": 17,
-            "buy_conditions_met": 15,
-            "sell_conditions_met": 4,
-            "confidence_percentage": "88.24%",
-            "dominant_bias_reason": "H4 trend is bullish with ascending higher lows on M15/H1 forming an ascending triangle above key 1.07250 QT sub-level and M15 demand/FVG at 1.07210-1.07240. RSI at 59.4 and positive momentum align across 15 of 17 doctrine concepts."
-          },
-          "risk_profile": {
-            "expected_rr": "1:10.4",
-            "stop_type": "HTF structure invalidation (preemptive)",
-            "note": "Preemptive entry captures full HTF continuation without waiting for wick confirmation."
-          },
-          "status": "PENDING - valid only if price taps predictive zone"
+            "buy_conditions_met": 5,
+            "sell_conditions_met": 6,
+            "confidence_percentage": "35.3%",
+            "dominant_bias_reason": "Sell scenario marginally leads due to persistent upper wick rejections near the 1.0740-1.0747 supply ceiling, but overall multi-timeframe neutrality, flat indicator momentum/volume, and failure to clear the 80% confidence threshold mandate staying out of the market."
+          }
         }
       }
     },
@@ -58,13 +29,13 @@
       "signal": {
         "trade_signal_doctrine": {
           "status": "NO TRADE",
-          "reason": "Extreme price compression and neutral alignment across all timeframes (H4, H1, M15, M5 all sideways). M15 ATR is ultra-low at 0.21618 and M15 RSI is neutral at 51.5, reflecting price locked in an extremely narrow 0.22 range (3639.66 to 3639.88) with zero structural expansion, order flow imbalance, or actionable defensive staff zones. Neither Buy nor Sell scenarios meet the mandatory 80% confidence threshold (14/17 concept alignments required).",
+          "reason": "The market is in extreme multi-timeframe sideways consolidation across H4, H1, M15, and M5 timeframes, bound within an ultra-tight ~0.22 USD range (3639.66 - 3639.88). M15 ATR sits at 0.21431 and RSI at 48.2, reflecting zero directional momentum or structural displacement. No valid predictive defensive staff zone, Break of Structure (BOS), or Fair Value Gap (FVG) exists to construct a high-probability preemptive trade setup with the required 1:10+ R:R ratio.",
           "confidence_model": {
             "total_doctrine_checks": 17,
-            "buy_conditions_met": 5,
+            "buy_conditions_met": 4,
             "sell_conditions_met": 4,
-            "confidence_percentage": "29.4%",
-            "dominant_bias_reason": "Multi-timeframe neutrality across H4/H1/M15/M5 combined with severe volatility contraction (ATR 0.216) and lack of directional BOS/FVG prevent identifying a reliable predictive defensive staff wick-rejection zone."
+            "confidence_percentage": "23.5%",
+            "dominant_bias_reason": "Both Buy and Sell scenarios fail to meet the mandatory 80% confidence threshold (4/17 = 23.5%). The total lack of trend, volume expansion, structural breaks, or unmitigated gaps across all four timeframes makes any preemptive wick-rejection entry invalid under doctrine rules."
           }
         }
       }
