@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27 15:44 UTC",
+  "generated_at": "2026-12-27 20:02 UTC",
   "doctrine": "Preemptive Predictive Wick-Rejection / Defensive Staff",
   "results": {
     "BTC/USD": {
@@ -11,52 +11,23 @@
     "EUR/USD": {
       "asset_class": "forex",
       "signal": {
-        "trade_signal_doctrine": {
-          "asset": "EUR/USD",
-          "bias": "BUY",
-          "trade_type": "BUY-LIMIT",
-          "entry_zone": "1.07000 - 1.07020",
-          "entry_price": "1.07015",
-          "invalidation_stop": "1.06965",
-          "take_profit": {
-            "primary_tp": "1.07250",
-            "extreme_tp": "1.07520",
-            "risk_reward_ratio": "1:10.1"
-          },
-          "timeframes_used": [
-            "H4",
-            "H1",
-            "M15",
-            "M5"
-          ],
-          "entry_logic": "Preemptive entry at predicted wick-rejection zone (defensive staff) with tight SL; no waiting for confirmation.",
-          "confluences": [
-            "Confluence 1: Quarter Theory major psychological barrier (1.07000) intersects with H4/H1 Demand Zone (1.06980-1.07015) and ICT/SMC sell-side liquidity sweep of previous session lows (1.07002). Institutional buy orders absorb selling pressure, validated by M15 RSI at extreme oversold (4.4) confirming seller exhaustion.",
-            "Confluence 2: Malaysian SNR (MSNR) horizontal support origin at 1.07000 aligns with Candle Range Theory (CRT) lower expansion boundary and lower wick rejection Candlestick Patterns on M5/M15. The defensive staff zone is further validated by price pushing to the lower Bollinger Band (-2.5 SD extension relative to M15 ATR 0.00037).",
-            "Confluence 3: M5 internal Break of Structure (BOS) potential combines with a lower Trendline Bounce off the neutral H4 channel and a Chart Pattern double-bottom structure around 1.07000. Volume VPVR point of control shows heavy volume absorption and Accumulation/Distribution leveling at support.",
-            "Confluence 4: Unmitigated Fair Value Gap (FVG) overhead between 1.07125 and 1.07200 provides a strong bullish draw on liquidity, aligning with Fibonacci Retracement (0.618/0.786 discount array of the 1.06726-1.07557 swing) and SMC Order Block mitigation. MACD downward momentum decelerates near key support.",
-            "Confluence 5: Standard Deviation -2.0 extension zone intersects with Fibonacci Circle support geometry near 1.07000-1.07015, solidifying the predictive defensive staff resting limit order. ADX indicates non-trending range consolidation, favoring a mean-reverting swing high target across H1/H4 timeframes."
-          ],
-          "confidence_model": {
-            "total_doctrine_checks": 17,
-            "buy_conditions_met": 15,
-            "sell_conditions_met": 2,
-            "confidence_percentage": "88.2%",
-            "dominant_bias_reason": "M15 RSI at 4.4 extreme oversold level hitting the Major Quarter Point 1.07000 and H4/H1 demand support, backed by liquidity sweep and volume absorption confluences."
-          },
-          "risk_profile": {
-            "expected_rr": "1:10.1",
-            "stop_type": "HTF structure invalidation (preemptive)",
-            "note": "Preemptive entry captures full HTF continuation without waiting for wick confirmation."
-          },
-          "status": "PENDING - valid only if price taps predictive zone"
-        }
+        "error": "503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash:generateContent"
       }
     },
     "XAU/USD": {
       "asset_class": "metals",
       "signal": {
-        "error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)"
+        "trade_signal_doctrine": {
+          "status": "NO TRADE",
+          "reason": "Neither Buy nor Sell scenario meets the mandatory 80% confidence threshold (minimum 14 out of 17 doctrine checks required). Multi-timeframe trend alignment across H4, H1, M15, and M5 remains entirely sideways/neutral. While M15 RSI is severely oversold at 12.7 (suggesting mean-reversion potential), price lacks bullish Market Structure Shift (MSS) or Break of Structure (BOS) confirmation. Conversely, taking a preemptive Sell position at the current low of 3632.87 into extreme oversold momentum creates unacceptable risk of a sharp wick rejection back into the overhead M15 Fair Value Gap (3634.25 - 3639.71).",
+          "confidence_model": {
+            "total_doctrine_checks": 17,
+            "buy_conditions_met": 6,
+            "sell_conditions_met": 7,
+            "confidence_percentage": "Buy: 35.29%, Sell: 41.18%",
+            "dominant_bias_reason": "Slight sell bias is observed due to recent lower timeframe bearish displacement from 3642.14 down to 3632.78 and a micro BOS below 3634.25; however, severely oversold momentum (M15 RSI 12.7) and flat trend indicators prevent achieving the necessary 80% confluence threshold."
+          }
+        }
       }
     }
   }
