@@ -1,56 +1,17 @@
 {
-  "generated_at": "2026-12-28 13:01 UTC",
+  "generated_at": "2026-12-28 23:15 UTC",
   "doctrine": "Preemptive Predictive Wick-Rejection / Defensive Staff",
   "results": {
     "BTC/USD": {
       "asset_class": "crypto",
       "signal": {
-        "trade_signal_doctrine": {
-          "asset": "BTC/USD",
-          "bias": "SELL",
-          "trade_type": "SELL-LIMIT",
-          "entry_zone": "48450.00 - 48550.00",
-          "entry_price": "48480.00",
-          "invalidation_stop": "48675.00",
-          "take_profit": {
-            "primary_tp": "47680.00",
-            "extreme_tp": "46520.00",
-            "risk_reward_ratio": "1:10.05"
-          },
-          "timeframes_used": [
-            "H4",
-            "H1",
-            "M15",
-            "M5"
-          ],
-          "entry_logic": "Preemptive entry at predicted wick-rejection zone (defensive staff) with tight SL; no waiting for confirmation.",
-          "confluences": [
-            "Confluence 1: Smart Money Concepts order block mitigation intersects with an unmitigated H1 supply zone (48450-48550) and the 48500 Major Quarter Theory psychological handle, directly aligning with the 0.5 Fibonacci retracement level (48479.27) calculated from the H4 impulse swing (49282.20 to 47676.34), creating a high-probability institutional defensive staff.",
-            "Confluence 2: H4 and H1 trend indicators maintain a clear bearish posture with price residing below dynamic EMA50/200 resistance and the Ichimoku cloud, confirming that the recent H4/H1 bearish Break of Structure (BOS) down to 47676.34 left an unmitigated H1 Fair Value Gap (FVG) where upper wick candlestick rejection patterns validate institutional selling interest.",
-            "Confluence 3: Candle Range Theory (CRT) indicates upper H1 range contraction near 48500 while Malaysian SNR establishes a key resistance swap level within an M15 bearish flag chart pattern, synchronized with M15 RSI (47.7) exhausting near mid-line equilibrium as LTF Stochastic and CCI oscillators roll over from overbought territory.",
-            "Confluence 4: ICT buy-side liquidity sweep above 48400 retests the underside of a broken H1 ascending trendline with M15 wick-rejection shooting star candles, validated by M15 ATR (122.58) projecting maximum volatility expansion into the upper Bollinger Band and +2 Standard Deviation volatility channel at 48480.",
-            "Confluence 5: Decreasing volume profile (VPVR) on the M15/M5 corrective rally into the 48500 high-volume node confirms lack of buy-side demand, while an M5 micro Break of Structure at the 48480 intraday supply decision point signals preemptive rejection off the defensive staff prior to HTF downtrend extension."
-          ],
-          "confidence_model": {
-            "total_doctrine_checks": 17,
-            "buy_conditions_met": 2,
-            "sell_conditions_met": 15,
-            "confidence_percentage": "88.24%",
-            "dominant_bias_reason": "Macro H4 and H1 timeframes remain strongly bearish following HTF Break of Structure to 47676.34. 15 of 17 doctrine checks confirm Sell bias as price retraces into the 48480 defensive staff zone (0.5 Fib, H1 FVG, 48500 Quarter Theory level), offering a clear preemptive wick-rejection entry with 1:10.05 R:R potential."
-          },
-          "risk_profile": {
-            "expected_rr": "1:10.05",
-            "stop_type": "HTF structure invalidation (preemptive)",
-            "note": "Preemptive entry captures full HTF continuation without waiting for wick confirmation."
-          },
-          "status": "PENDING - valid only if price taps predictive zone"
-        }
+        "error": "503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash:generateContent"
       }
     },
     "EUR/USD": {
       "asset_class": "forex",
       "signal": {
-        "error": "503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash:generateContent"
+        "error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)"
       }
     },
     "XAU/USD": {
